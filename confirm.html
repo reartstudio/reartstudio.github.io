@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تأكيد الحجز | RE ArtStudio</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2B2320">
+<link rel="icon" href="assets/logo_brown.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=19">
+<link rel="stylesheet" href="texture.css?v=1">
+<style>
+  /* short paper head: they already booked, so no photos before the form */
+  .chero{padding:54px 0 6px;text-align:center}
+  .chero h1{font-size:clamp(34px,5vw,54px);margin:0}
+  .chero h1 b{color:var(--maroon)}
+  .chero p{color:var(--muted);font-size:17px;max-width:560px;margin:10px auto 0}
+
+  /* form + side photo */
+  .confirm{padding:30px 0 90px}
+  #form,#f,#done{scroll-margin-top:84px}
+  .confirm .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;max-width:820px}
+  .confirm .head{grid-column:1/-1;margin-bottom:-8px}
+  .confirm .head h2{font-size:clamp(32px,4.4vw,46px)}
+  .confirm .head p{color:var(--muted);margin:6px 0 0}
+  .side{display:grid;gap:16px}
+  .help{background:var(--paper);background-image:var(--tx-linen);background-size:320px;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+  .help b{display:block;font:700 22px Amiri,serif;margin-bottom:4px}
+  .help p{margin:0 0 14px;color:var(--muted);font-size:15px}
+  .help ul{list-style:none;padding:0;margin:0 0 14px;font-size:15px}
+  .help li{padding:6px 0;border-bottom:1px dashed var(--line)}
+  .help li::before{content:"🤍 "}
+  .help .btn{padding:10px 18px;font-size:14px}
+  @media(max-width:900px){
+    .confirm{padding:44px 0 70px}
+    .confirm .wrap{grid-template-columns:1fr;gap:26px}
+    .side{position:static;grid-template-columns:1fr}
+  }
+
+  #f{display:grid;gap:18px}
+  #f section{background:var(--paper);background-image:var(--tx-linen);background-size:320px;border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 18px 40px -28px rgba(43,35,32,.35)}
+  #f section::before{display:none}
+  #f h2{font-size:26px;margin:0 0 16px;display:flex;align-items:baseline;gap:10px}
+  #f h2 span{font:italic 500 17px "Cormorant Garamond",serif;color:var(--gold)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .full{grid-column:1/-1}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}#f section{padding:22px 18px}}
+  label.f{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+  .req{color:var(--gold)}
+  .hint{font-size:13px;color:var(--muted);font-weight:400}
+  #f input[type=text],#f input[type=tel],#f input[type=date],#f input[type=number],#f textarea{
+    width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;transition:border-color .15s,box-shadow .15s}
+  #f input[type=date]{min-height:50px}
+  #f input[type=tel],#f input.num{direction:ltr;text-align:right}
+  #f textarea{min-height:96px;resize:vertical}
+  #f input:focus,#f textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(165,126,82,.18)}
+  #f .bad{border-color:#a8352f!important}
+  /* header banner from the old Google Form */
+  .fbanner{width:100%;aspect-ratio:4/1;object-fit:cover;object-position:50% 45%;border-radius:18px;box-shadow:0 18px 40px -28px rgba(43,35,32,.45)}
+  @media(max-width:560px){.fbanner{aspect-ratio:5/2}}
+  /* package choices as photo cards (photos from the old Google Form) */
+  .chips{display:grid;grid-template-columns:1fr;gap:14px}
+  .chip{position:relative;display:block;cursor:pointer;border:2px solid var(--line);border-radius:16px;overflow:hidden;background:#fffdf8;background-image:var(--tx-linen);background-size:320px;transition:border-color .15s,box-shadow .15s;user-select:none}
+  .chip input{position:absolute;opacity:0;pointer-events:none}
+  .chip img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .chip span{display:block;padding:12px 16px;text-align:center;font-weight:700;font-size:18px;transition:all .15s}
+  .chip::after{content:"✓";position:absolute;top:12px;inset-inline-start:12px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;font-weight:700;background:rgba(255,255,255,.9);color:transparent;border:2px solid var(--line);transition:all .15s}
+  .chip:has(input:checked){border-color:var(--maroon);box-shadow:0 0 0 2px var(--maroon)}
+  .chip:has(input:checked)::after{background:var(--maroon);border-color:var(--maroon);color:#F8F1E1}
+  .chip input:checked~span{background:var(--maroon);color:#F8F1E1}
+  .chip:has(input:focus-visible){box-shadow:0 0 0 3px rgba(165,126,82,.4)}
+  .money{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:end}
+  @media(max-width:560px){.money{grid-template-columns:1fr 1fr}}
+  .remain{background:var(--maroon);background-image:var(--tx-grain);background-size:320px;color:#F4E8D6;border-radius:12px;padding:8px 14px;min-height:50px}
+  .remain small{display:block;font-size:12px;color:var(--gold2)}
+  .remain b{font-size:19px}
+  .same{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer}
+  .same input{width:18px;height:18px;accent-color:var(--maroon)}
+  .err-msg{color:#a8352f;font-size:15px;text-align:center;min-height:1em;margin:0}
+  #btn{justify-content:center;width:100%;font-size:17px;padding:16px;border:0;cursor:pointer;font-family:inherit}
+  #btn:disabled{opacity:.55;cursor:wait}
+  .done{display:none;text-align:center;background:var(--paper);background-image:var(--tx-linen);background-size:320px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .done img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 35%}
+  .done .in{padding:34px 24px 44px}
+  .done h2{font-size:38px;margin:8px 0 10px}
+  .done p{color:var(--muted)}
+  .sum{list-style:none;padding:0;margin:14px auto 18px;max-width:420px;text-align:right;font-size:16px}
+  .sum li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .sum li b{font-weight:700}
+
+  /* packages (same tiers and prices as packages.html) */
+  .pkhint{margin:-6px 0 16px;color:var(--muted);font-size:15px}
+  .pkhint a{color:var(--maroon);font-weight:600}
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  @media(max-width:700px){.tiers{grid-template-columns:1fr}}
+  .tiers .chip span{font-size:19px;padding:46px 12px 16px}
+  .tiers .chip small{display:block;font-weight:400;font-size:13px;opacity:.75;margin-top:2px}
+  .tiers .chip em{display:block;font:700 18px Amiri,serif;font-style:normal;color:var(--gold);margin-top:4px}
+  .tiers .chip input:checked~span em{color:var(--gold2)}
+  .tiers.bad{outline:2px solid #a8352f;outline-offset:6px;border-radius:16px}
+  .seg{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0 0}
+  .seg[hidden]{display:none}
+  .seg b{font-weight:600;font-size:15px;margin-inline-end:4px}
+  .seg label{cursor:pointer}
+  .seg input{position:absolute;opacity:0;pointer-events:none}
+  .seg span{display:inline-block;padding:9px 18px;border:1.5px solid var(--line);border-radius:99px;background:#fff;font-weight:600;font-size:15px;transition:all .15s}
+  .seg input:checked+span{background:var(--maroon);border-color:var(--maroon);color:#F8F1E1}
+  .seg input:focus-visible+span{box-shadow:0 0 0 3px rgba(165,126,82,.4)}
+  .seg input:disabled+span{opacity:.35;cursor:not-allowed}
+  .picked{margin-top:16px;background:var(--maroon);background-image:var(--tx-grain);background-size:320px;color:#F4E8D6;border-radius:14px;padding:16px 20px}
+  .picked .tag{font:600 11px "IBM Plex Sans Arabic";letter-spacing:3px;color:var(--gold2)}
+  .picked b{display:block;font:700 24px Amiri,serif;margin:2px 0 8px}
+  .picked ul{list-style:none;padding:0;margin:0;font-size:14px;columns:2;column-gap:20px}
+  .picked li::before{content:"✓ ";color:var(--gold2)}
+  @media(max-width:560px){.picked ul{columns:1}}
+  .addh{font:700 20px Amiri,serif;margin:22px 0 10px}
+</style>
+</head>
+<body data-wa="أهلًا 🤍 عندي سؤال عن تأكيد الحجز.">
+
+<nav><div class="wrap">
+  <a class="logo" href="index.html" aria-label="RE ArtStudio"><img src="assets/logo_brown.png" alt="RE ArtStudio"></a>
+  <div class="links" id="menu"><a href="index.html">الرئيسية</a><a href="packages.html">الباكدجات</a><a href="book.html">دليل العروسة</a><a href="confirm.html" aria-current="page" style="color:var(--gold)">تأكيد الحجز</a></div>
+  <a class="btn" href="https://wa.me/201024724578?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%F0%9F%A4%8D%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2.">عندكم سؤال؟</a>
+  <button class="menubtn" aria-label="القايمة" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+</div></nav>
+
+<header class="chero"><div class="wrap">
+  <span class="kicker">BOOKING CONFIRMATION</span>
+  <h1>خطوة أخيرة… <b>ونثبّت يومكم</b></h1>
+  <p>شكراً إنكم اختارتونا 🤍 املوا البيانات دي مرة واحدة، وهي اللي هنشتغل بيها في يومكم.</p>
+</div></header>
+
+<main class="confirm" id="form"><div class="wrap">
+
+  <div class="main">
+  <form id="f" novalidate>
+    <section>
+      <h2><span>01</span> الباكدج المتفق عليها</h2>
+      <p class="pkhint">دي نفس باكدجات الموقع. اختاروا اللي اتفقنا عليه، والسعر بيتكتب لوحده، وتقدروا تعدّلوه لو اتفقنا على حاجة تانية. <a href="packages.html" target="_blank" rel="noopener">تفاصيل الباكدجات ←</a></p>
+      <div class="tiers" id="tiers">
+        <label class="chip"><input type="radio" name="tier" value="half"><span>نص يوم<small>٦ ساعات · السيشن والقاعة</small><em>من 5,000 جنيه</em></span></label>
+        <label class="chip"><input type="radio" name="tier" value="nine"><span>٩ ساعات<small>تجهيزك، والسيشن، والقاعة</small><em>8,000 جنيه</em></span></label>
+        <label class="chip"><input type="radio" name="tier" value="full"><span>يوم كامل · ١٢ ساعة<small>١٢ ساعة تغطية</small><em>من 10,000 جنيه</em></span></label>
+      </div>
+      <div class="seg" id="photogs" hidden>
+        <b>عدد المصوّرين</b>
+        <label><input type="radio" name="photographers" value="1"><span>مصوّر واحد</span></label>
+        <label><input type="radio" name="photographers" value="2"><span>مصوّرين</span></label>
+      </div>
+      <div class="grid" style="margin-top:14px">
+        <div class="full">
+          <label class="f" for="otherPackage">أي حاجة تانية اتفقنا عليها</label>
+          <input type="text" id="otherPackage" name="otherPackage">
+        </div>
+        <div class="full">
+          <label class="f" for="packageDetails">تفاصيل الباكدج</label>
+          <textarea id="packageDetails" name="packageDetails" rows="2" style="min-height:64px"></textarea>
+        </div>
+      </div>
+      <div class="money" style="margin-top:14px">
+        <div>
+          <label class="f" for="total">التكلفة الإجمالية</label>
+          <input type="text" inputmode="numeric" id="total" name="total" class="num">
+        </div>
+        <div>
+          <label class="f" for="deposit">المقدم <span class="req">*</span></label>
+          <input type="text" inputmode="numeric" id="deposit" name="deposit" class="num" required>
+        </div>
+        <div class="remain"><small>الباقي</small><b id="rem">—</b></div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span>02</span> المواعيد والمكان</h2>
+      <div class="grid">
+        <div>
+          <label class="f" for="weddingDate">تاريخ الفرح <span class="req">*</span></label>
+          <input type="date" id="weddingDate" name="weddingDate" required>
+        </div>
+        <div>
+          <label class="f" for="hennaDate">تاريخ تاني <span class="hint">(لو موجود)</span></label>
+          <input type="date" id="hennaDate" name="hennaDate">
+        </div>
+        <div class="full">
+          <label class="f" for="location">مكان المناسبة / المحافظة <span class="req">*</span></label>
+          <input type="text" id="location" name="location" required>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span>03</span> بياناتكم</h2>
+      <div class="grid">
+        <div>
+          <label class="f" for="groomName">اسم العريس <span class="req">*</span></label>
+          <input type="text" id="groomName" name="groomName" required autocomplete="off">
+        </div>
+        <div>
+          <label class="f" for="groomPhone">رقم العريس <span class="req">*</span></label>
+          <input type="tel" id="groomPhone" name="groomPhone" required placeholder="01xxxxxxxxx">
+        </div>
+        <div>
+          <label class="f" for="brideName">اسم العروسة</label>
+          <input type="text" id="brideName" name="brideName" autocomplete="off">
+        </div>
+        <div>
+          <label class="f" for="bridePhone">رقم العروسة</label>
+          <input type="tel" id="bridePhone" name="bridePhone" placeholder="01xxxxxxxxx">
+        </div>
+        <div class="full">
+          <label class="same"><input type="checkbox" id="sameWa" checked> رقم الواتس هو نفس رقم العريس</label>
+          <div id="waBox" hidden style="margin-top:10px">
+            <label class="f" for="whatsapp">رقم التواصل على الواتس <span class="req">*</span></label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="01xxxxxxxxx">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span>04</span> Safe space to talk 🤍</h2>
+      <label class="f" for="notes">لو عندك أي تعليق أو حاجة معينة ناخد بالنا منها عرّفنا بيها <span class="hint">— أو احكولنا عنكم شوية، بتفرق وقت التصوير</span></label>
+      <textarea id="notes" name="notes"></textarea>
+    </section>
+
+    <p class="err-msg" id="err" role="alert"></p>
+    <button type="submit" class="btn" id="btn">تأكيد الحجز</button>
+  </form>
+
+  <div class="done" id="done">
+    <img src="assets/our_15.jpg" alt="عريس وعروسة في ضوء الغروب">
+    <div class="in">
+      <span class="latin" style="color:var(--gold);font-size:22px">see you on your day</span>
+      <h2>اتأكد حجزكم 🤍</h2>
+      <ul class="sum" id="sum"></ul>
+      <p>وصلتنا بياناتكم 🤍 ولو عندكم أي سؤال، كلمونا على الواتس.</p>
+      <p style="margin-top:22px"><a class="btn" href="index.html">الرجوع للموقع</a></p>
+    </div></div>
+  </div>
+  </div>
+
+  <aside class="side">
+    <div class="help">
+      <b>بعد ما تأكدوا</b>
+      <ul>
+        <li>البيانات بتوصلنا على طول</li>
+        <li>بنثبّت ميعادكم في جدولنا</li>
+        <li>بنكلمكم على الواتس قبل المناسبة</li>
+      </ul>
+      <p>في حاجة مش واضحة؟ ابعتولنا.</p>
+      <a class="btn ghost" href="https://wa.me/201024724578?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%F0%9F%A4%8D%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2.">واتساب 01024724578</a>
+    </div>
+  </aside>
+</div></main>
+
+
+<footer><div class="wrap">
+  <img src="assets/logo_white.png" alt="RE ArtStudio">
+  <span class="latin">details matter</span>
+  <span class="grow"></span>
+  <a href="index.html">الاستوديو</a>
+  <a href="https://www.instagram.com/re.artstudio/" target="_blank" rel="noopener">Instagram</a>
+  <a href="https://www.tiktok.com/@re.artstudio" target="_blank" rel="noopener">TikTok</a>
+  <a href="https://wa.me/201024724578">WhatsApp 01024724578</a>
+  <a href="terms.html">Terms</a><a href="privacy.html">Privacy</a>
+</div></footer>
+<a class="wafab" href="https://wa.me/201024724578?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%F0%9F%A4%8D%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2.">واتساب 💬</a>
+
+<script>
+  // لينك Google Apps Script Web App (بينتهي بـ /exec)
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx28GQo6HvSoYaRkqd-PoyRtHUcMV48iBt7eAXvRlu7jyf8tZo3aTpCJlN27vO89gbTpA/exec';
+  const $ = id => document.getElementById(id);
+  const toAscii = s => String(s||'').replace(/[٠-٩]/g, c => '٠١٢٣٤٥٦٧٨٩'.indexOf(c));
+  const num = v => { const t = toAscii(v).replace(/[^\d.]/g,''); return t ? Number(t) : null; };
+
+  function updateRemain(){
+    const t = num($('total').value), d = num($('deposit').value);
+    $('rem').textContent = (t !== null && d !== null) ? (t - d).toLocaleString('en') : '—';
+  }
+  $('total').addEventListener('input', updateRemain);
+  $('deposit').addEventListener('input', updateRemain);
+
+  /* the site's packages (keep in sync with packages.html) */
+  const PLANS = {
+    half: { 1:{id:'p-h1',tag:'HALF DAY · 6 HOURS · 1',name:'نص يوم · ٦ ساعات · مصوّر واحد',price:5000,items:['مصوّر واحد','السيشن بتاعكم','القاعة']},
+            2:{id:'p-h2',tag:'HALF DAY · 6 HOURS · 2',name:'نص يوم · ٦ ساعات · مصوّرين',price:7000,items:['مصوّرين','السيشن بتاعكم','القاعة من زاويتين']} },
+    nine: { 1:{id:'p-9',tag:'9 HOURS · 1',name:'٩ ساعات · مصوّر واحد',price:8000,items:['التجهيز','السيشن بتاعكم','القاعة']} },
+    full: { 1:{id:'p-12a',tag:'12 HOURS · 1 PHOTOGRAPHER',name:'١٢ ساعة · مصوّر واحد',price:10000,items:['١٢ ساعة تغطية','تجهيزك، والسيشن، والقاعة','مصوّر واحد']},
+            2:{id:'p-12b',tag:'12 HOURS · 2 PHOTOGRAPHERS',name:'١٢ ساعة · مصوّرين',price:18000,items:['١٢ ساعة تغطية','مصوّر معاكي ومصوّر مع العريس','القاعة من زاويتين']} }
+  };
+  let totalTouched = false, plan = null;
+  $('total').addEventListener('input', () => { totalTouched = true; });
+  function pickPlan(){
+    const f = $('f'), t = (f.querySelector('input[name=tier]:checked') || {}).value;
+    const ph = $('photogs');
+    plan = null;
+    if (!t) { ph.hidden = true; return; }
+    const opts = PLANS[t], two = !!opts[2];
+    ph.hidden = (t === 'nine');
+    ph.querySelector('input[value="2"]').disabled = !two;
+    let n = Number((f.querySelector('input[name=photographers]:checked') || {}).value) || 1;
+    if (!opts[n]) n = 1;
+    ph.querySelector('input[value="' + n + '"]').checked = true;
+    plan = opts[n];
+    if (!totalTouched || !$('total').value) { $('total').value = plan.price.toLocaleString('en'); totalTouched = false; updateRemain(); }
+  }
+  document.querySelectorAll('input[name=tier], input[name=photographers]').forEach(i => i.addEventListener('change', pickPlan));
+  /* deep link from packages.html: confirm.html?p=p-12b */
+  (() => {
+    const id = new URLSearchParams(location.search).get('p');
+    if (!id) return;
+    for (const [t, o] of Object.entries(PLANS)) for (const [n, p] of Object.entries(o)) if (p.id === id) {
+      $('f').querySelector('input[name=tier][value=' + t + ']').checked = true; pickPlan();
+      $('f').querySelector('input[name=photographers][value="' + n + '"]').checked = true; pickPlan();
+      setTimeout(() => $('tiers').scrollIntoView({behavior:'smooth', block:'center'}), 300);
+    }
+  })();
+
+  $('sameWa').addEventListener('change', () => { $('waBox').hidden = $('sameWa').checked; });
+
+  function collect(){
+    const f = $('f');
+    const val = n => (f.elements[n].value || '').trim();
+    return {
+      packages: plan ? [plan.name] : [],
+      planId: plan ? plan.id : '', planPrice: plan ? plan.price : '',
+      otherPackage: val('otherPackage'),
+      packageDetails: val('packageDetails'),
+      total: val('total'), deposit: val('deposit'),
+      weddingDate: val('weddingDate'), hennaDate: val('hennaDate'),
+      location: val('location'),
+      groomName: val('groomName'), groomPhone: val('groomPhone'),
+      brideName: val('brideName'), bridePhone: val('bridePhone'),
+      whatsapp: $('sameWa').checked ? val('groomPhone') : val('whatsapp'),
+      editChoice: (f.querySelector('input[name=editChoice]:checked') || {}).value || '',
+      notes: val('notes'),
+    };
+  }
+
+  function check(d){
+    document.querySelectorAll('.bad').forEach(e => e.classList.remove('bad'));
+    let first = null;
+    const mark = id => { $(id).classList.add('bad'); first = first || $(id); };
+    if (!d.packages.length && !d.otherPackage) { mark('tiers'); }
+    ['deposit','weddingDate','location','groomName','groomPhone'].forEach(k => { if (!d[k]) mark(k); });
+    if (!$('sameWa').checked && !d.whatsapp) mark('whatsapp');
+    ['groomPhone','bridePhone','whatsapp'].forEach(k => {
+      if (d[k] && toAscii(d[k]).replace(/\D/g,'').length < 10) mark(k);
+    });
+    if (first) { first.scrollIntoView({behavior:'smooth', block:'center'}); first.focus({preventScroll:true}); }
+    return !first;
+  }
+
+  $('f').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = collect();
+    $('err').textContent = '';
+    if (!check(d)) { $('err').textContent = 'كمّل الخانات المعلّمة باللون الأحمر'; return; }
+    $('btn').disabled = true; $('btn').textContent = 'جاري التأكيد…';
+
+    const sumRows = [['الباكدج', d.packages.join(' + ') || d.otherPackage], ['تاريخ الفرح', d.weddingDate], ['المقدّم', d.deposit], ['الباقي', $('rem').textContent]].filter(r => r[1] && r[1] !== '—');
+    $('sum').innerHTML = sumRows.map(r => '<li><span>' + r[0] + '</span><b>' + String(r[1]).replace(/[<>&]/g, '') + '</b></li>').join('');
+    const ok = () => { $('f').style.display = 'none'; $('done').style.display = 'block'; window.scrollTo({top:0}); };
+    const fail = err => {
+      $('btn').disabled = false; $('btn').textContent = 'تأكيد الحجز';
+      $('err').textContent = (err && err.message) ? err.message : 'حصلت مشكلة، جرّب تاني';
+    };
+
+    if (!SCRIPT_URL) {
+      if (location.hostname === 'localhost') { console.log('preview submit', d); setTimeout(ok, 600); return; } // معاينة محلية
+      return fail(new Error('الفورم لسه مش متوصل، كلمنا واتساب 01024724578'));
+    }
+    fetch(SCRIPT_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d) })
+      .then(r => r.json())
+      .then(res => res.ok ? ok() : fail(new Error(res.error)))
+      .catch(() => fail(new Error('النت فصل أو حصلت مشكلة، جرّب تاني أو كلمنا واتساب')));
+  });
+  document.addEventListener('input', e => e.target.classList && e.target.classList.remove('bad'));
+</script>
+<script>
+  /* floating WhatsApp on phones (same rule as interact.js): shows after the first screen, hides while another WhatsApp link or the form is on screen, so it never covers a field */
+  (() => {
+    const fab = document.querySelector('.wafab'), blockers = new Set();
+    const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? blockers.add(e.target) : blockers.delete(e.target)); upd(); });
+    document.querySelectorAll('a[href*="wa.me"]:not(.wafab), #f, #done').forEach(el => { if (!el.closest('nav')) io.observe(el); });
+    function upd(){ fab.classList.toggle('show', scrollY > innerHeight * .8 && blockers.size === 0); }
+    addEventListener('scroll', upd, { passive: true }); upd();
+  })();
+  /* the submit code scrolls to the top on success; the thank-you card sits under the hero, so bring it into view */
+  new MutationObserver(() => {
+    const d = document.getElementById('done');
+    if (d.style.display === 'block') setTimeout(() => d.scrollIntoView({ block: 'start' }), 30);
+  }).observe(document.getElementById('done'), { attributes: true, attributeFilter: ['style'] });
+</script>
+
+</body>
+</html>

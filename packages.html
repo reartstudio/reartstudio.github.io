@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/logo_brown.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=19">
 <link rel="stylesheet" href="interact.css?v=1">
 <link rel="stylesheet" href="texture.css?v=1">
 <script>document.documentElement.classList.add('js')</script>
@@ -28,7 +28,7 @@
 
 <nav><div class="wrap">
   <a class="logo" href="index.html" aria-label="RE ArtStudio"><img src="assets/logo_brown.png" alt="RE ArtStudio"></a>
-  <div class="links" id="menu"><a href="index.html">الرئيسية</a><a href="packages.html">الباكدجات</a><a href="book.html">دليل العروسة</a><a href="index.html#faq">أسئلتك</a></div>
+  <div class="links" id="menu"><a href="index.html">الرئيسية</a><a href="packages.html">الباكدجات</a><a href="book.html">دليل العروسة</a><a href="confirm.html">تأكيد الحجز</a><a href="index.html#faq">أسئلتك</a></div>
   <a class="btn" href="https://wa.me/201024724578?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%F0%9F%A4%8D%20%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%AD%D9%83%D9%8A%D9%84%D9%83%D9%85%20%D8%B9%D9%86%20%D9%81%D8%B1%D8%AD%D9%8A">احكيلنا عن فرحك</a>
   <button class="menubtn" aria-label="القايمة" onclick="document.getElementById(\'menu\').classList.toggle(\'open\')">☰</button>
 </div></nav>
@@ -59,11 +59,11 @@
 (function(){
  const Q=document.getElementById('quiz'),A={},$=s=>Q.querySelector(s);
  const WHY={'p-h1':'فرحك هادي ومش محتاجة التجهيز يتصوّر، فـ٦ ساعات بمصوّر واحد كفاية للسيشن والقاعة.',
-  'p-h2':'القاعة كبيرة، فمصوّرين يغطوها من زاويتين ومفيش لحظة تفوت.',
-  'p-9':'عايزة يومك من الصبح، والفرح مش كبير، فـ٩ ساعات بمصوّر واحد معاكي طول اليوم.',
-  'p-12a':'فرح كبير ويوم طويل، فمحتاجة ١٢ ساعة من غير ما تبصّي في الساعة.',
+  'p-h2':'القاعة كبيرة، فمصوّرين يصوّروها من زاويتين.',
+  'p-9':'عايزة تجهيزك يتصوّر، والفرح مش كبير، فـ٩ ساعات بمصوّر واحد.',
+  'p-12a':'فرح كبير ويوم طويل، فـ١٢ ساعة.',
   'p-12b':'تجهيزك وتجهيز العريس في نفس الوقت، فمصوّر معاكي ومصوّر معاه، ١٢ ساعة.'};
- const HEAD={'p-h1':'يومك بسيط وحلو… ونص يوم كفاية','p-h2':'قاعتك كبيرة… ومحتاجة عينين مش عين واحدة','p-9':'يومك يبدأ من الصبح… وده لازم يتحفظ','p-12a':'يومك طويل ومليان… ومش لازم تبصّي في الساعة','p-12b':'انتي والعريس في مكانين… ومحدش فيكم هيفوته حاجة'};
+ const HEAD={'p-h1':'يومك بسيط وحلو… ونص يوم كفاية','p-h2':'قاعتك كبيرة… ومحتاجة عينين مش عين واحدة','p-9':'تجهيزك… والسيشن… والقاعة','p-12a':'فرح كبير… و١٢ ساعة تصوير','p-12b':'انتي والعريس في مكانين… ومحدش فيكم هيفوته حاجة'};
  const flow=()=>A.prep==='no'?['prep','size']:['prep','size','groom'];
  const pick=()=>A.prep==='no'?(A.size==='big'?'p-h2':'p-h1'):(A.groom==='yes'?'p-12b':(A.size==='big'?'p-12a':'p-9'));
  let i=0;
@@ -102,35 +102,46 @@
       <p>السيشن والقاعة. مناسب لو التجهيز مش مهم يتصوّر، أو فرح هادي، أو كتب كتاب.</p><span class="go">شوفي الباكدجات ←</span></a>
     <a class="ch dark" href="#full"><span class="tag">FULL DAY</span><h3>يوم كامل <span class="en">Full Day</span></h3>
       <div class="meta"><b>٩ – ١٢ ساعة · 9–12 hrs</b><b>8,000 – 18,000 جنيه</b></div>
-      <p>من تجهيزك الصبح لحد آخر رقصة. مناسب لو عايزة تفتكري الفستان ومامتك وصحابك، أو الفرح كبير وفي أكتر من مكان.</p><span class="go">شوفي الباكدجات ←</span></a>
+      <p>التجهيز، والسيشن، والقاعة. مناسب لو عايزة تفتكري الفستان ومامتك وصحابك، أو الفرح كبير وفي أكتر من مكان.</p><span class="go">شوفي الباكدجات ←</span></a>
   </div>
   <div class="pk pk3" id="half">
     <div id="p-h1" class="plan"><span class="tag">HALF DAY · 6 HOURS · 1</span><h3>نص يوم · ٦ ساعات</h3><span class="en">Half Day · 6 Hours · 1 Photographer</span><div class="price">5,000 <small>جنيه · EGP</small></div>
-      <ul><li>مصوّر واحد · 1 Photographer</li><li>السيشن بتاعكم · Session</li><li>القاعة لحد آخر رقصة · Venue</li></ul>
+      <ul><li>مصوّر واحد · 1 Photographer</li><li>السيشن بتاعكم · Session</li><li>القاعة · Venue</li></ul>
       <p style="margin:-8px 0 18px;font-size:14px;color:var(--muted)">لو فرح هادي أو كتب كتاب.</p>
-      <a class="btn ghost" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20Half%20Day%20%C2%B7%201%20Photographer">اسألي عنها</a></div>
+      <a class="btn ghost" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20Half%20Day%20%C2%B7%201%20Photographer">اسألي عنها</a>
+      <a class="cflink" href="confirm.html?p=p-h1">اتفقنا؟ أكّدي الباكدج دي ←</a></div>
     <div id="p-h2" class="plan"><span class="tag">HALF DAY · 6 HOURS · 2</span><h3>نص يوم · ٦ ساعات · مصوّرين</h3><span class="en">Half Day · 6 Hours · 2 Photographers</span><div class="price">7,000 <small>جنيه · EGP</small></div>
       <ul><li>السيشن بتاعكم · Session</li><li>القاعة من زاويتين · Venue, 2 angles</li></ul>
       <p style="margin:-8px 0 18px;font-size:14px;color:var(--muted)">لو القاعة كبيرة ومحتاجة تغطية أكبر.</p>
-      <a class="btn ghost" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20Half%20Day%20%C2%B7%202%20Photographers">اسألي عنها</a></div>
+      <a class="btn ghost" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20Half%20Day%20%C2%B7%202%20Photographers">اسألي عنها</a>
+      <a class="cflink" href="confirm.html?p=p-h2">اتفقنا؟ أكّدي الباكدج دي ←</a></div>
     <div id="p-9" class="plan hot"><span class="tag">9 HOURS · 1</span><h3>٩ ساعات · مصوّر واحد</h3><span class="en">9 Hours · 1 Photographer</span><div class="price">8,000 <small>جنيه · EGP</small></div>
-      <ul><li>تجهيزك من الصبح · Getting ready</li><li>السيشن بتاعكم · Session</li><li>القاعة لحد آخر رقصة · Venue</li></ul>
-      <p style="margin:-8px 0 18px;font-size:14px;opacity:.8">لو عايزة تفتكري الصبح كمان: الفستان، ومامتك، وصحابك.</p>
-      <a class="btn gold" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%209%20Hours%20%C2%B7%201%20Photographer">اسألي عنها</a></div>
+      <ul><li>التجهيز · Getting ready</li><li>السيشن بتاعكم · Session</li><li>القاعة · Venue</li></ul>
+      <p style="margin:-8px 0 18px;font-size:14px;opacity:.8">لو عايزة تجهيزك يتصوّر: الفستان، ومامتك، وصحابك.</p>
+      <a class="btn gold" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%209%20Hours%20%C2%B7%201%20Photographer">اسألي عنها</a>
+      <a class="cflink" href="confirm.html?p=p-9">اتفقنا؟ أكّدي الباكدج دي ←</a></div>
   </div>
   <div class="tier12" id="full">
     <div class="tier12-head"><span class="tag">12 HOURS · FULL COVERAGE</span>
-      <h3>يومك كله… من غير ما تبصّي في الساعة</h3>
-      <p>لو فرحك مليان تفاصيل وأماكن وناس بتحبيهم، وعايزة كل لحظة تتحفظ من أول ما تصحي لحد آخر سلام، يبقى ١٢ ساعة. وقت كفاية لكل حاجة، من غير استعجال ومن غير ما حد يقولك «الوقت خلص».</p></div>
+      <h3>١٢ ساعة… وقت أطول ليومك</h3>
+      <p>لو فرحك مليان تفاصيل وأماكن وناس بتحبيهم، يبقى ١٢ ساعة: التجهيز، والسيشن، والقاعة.</p></div>
     <div class="pk2">
       <div id="p-12a" class="plan"><span class="tag">ONE PHOTOGRAPHER</span><h3>١٢ ساعة · مصوّر واحد</h3><span class="en">12 Hours · 1 Photographer</span><div class="price">10,000 <small>جنيه · EGP</small></div>
-        <ul><li>١٢ ساعة تغطية</li><li>تجهيزك، والسيشن، والقاعة</li><li>اللحظات الهادية اللي محدش بياخد باله منها</li><li>مصوّر واحد معاكي طول اليوم</li></ul>
-        <a class="btn ghost" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B3%D8%A7%D8%B9%D8%A9%20%D8%A8%D9%85%D8%B5%D9%88%D9%91%D8%B1%20%D9%88%D8%A7%D8%AD%D8%AF">اسألي عنها</a></div>
+        <ul><li>١٢ ساعة تغطية</li><li>تجهيزك، والسيشن، والقاعة</li><li>مصوّر واحد معاكي طول الـ١٢ ساعة</li></ul>
+        <a class="btn ghost" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B3%D8%A7%D8%B9%D8%A9%20%D8%A8%D9%85%D8%B5%D9%88%D9%91%D8%B1%20%D9%88%D8%A7%D8%AD%D8%AF">اسألي عنها</a>
+      <a class="cflink" href="confirm.html?p=p-12a">اتفقنا؟ أكّدي الباكدج دي ←</a></div>
       <div id="p-12b" class="plan hot"><span class="tag">TWO PHOTOGRAPHERS</span><h3>١٢ ساعة · مصوّرين</h3><span class="en">12 Hours · 2 Photographers</span><div class="price">18,000 <small>جنيه · EGP</small></div>
-        <ul><li>١٢ ساعة تغطية</li><li>مصوّر معاكي، ومصوّر مع العريس في نفس الوقت</li><li>القاعة من زاويتين: انتي، ووشوش اللي بيحبوكي</li><li>مفيش لحظة بتفوت لأن حد مشغول في مكان تاني</li></ul>
-        <a class="btn gold" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B3%D8%A7%D8%B9%D8%A9%20%D8%A8%D9%85%D8%B5%D9%88%D9%91%D8%B1%D9%8A%D9%86">اسألي عنها</a></div>
+        <ul><li>١٢ ساعة تغطية</li><li>مصوّر معاكي، ومصوّر مع العريس في نفس الوقت</li><li>القاعة من زاويتين: انتي، ووشوش اللي بيحبوكي</li></ul>
+        <a class="btn gold" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B3%D8%A7%D8%B9%D8%A9%20%D8%A8%D9%85%D8%B5%D9%88%D9%91%D8%B1%D9%8A%D9%86">اسألي عنها</a>
+      <a class="cflink" href="confirm.html?p=p-12b">اتفقنا؟ أكّدي الباكدج دي ←</a></div>
     </div>
   </div>
+  </div>
+  <div class="cover3"><span class="tag">WHAT WE COVER</span><h3>بنصوّرلك إيه؟</h3>
+    <div class="c3">
+      <figure><img src="assets/cf_session.jpg" alt="صور من سيشن عرسان" loading="lazy"><figcaption><b>السيشن</b>صوركم انتو الاتنين</figcaption></figure>
+      <figure><img src="assets/cf_hall.jpg" alt="صور من قاعة فرح" loading="lazy"><figcaption><b>القاعة</b>الزفة، والرقص، والناس اللي بتحبوكم</figcaption></figure>
+    </div>
   </div>
   <div class="custom">
     <div><span class="tag">CUSTOM</span><h3>فصّلي باكدجك براحتك</h3>
@@ -138,6 +149,7 @@
     <a class="btn" href="https://wa.me/201024724578?text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%A3%D9%81%D8%B5%D9%91%D9%84%20%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%84%D9%81%D8%B1%D8%AD%D9%8A">فصّلي باكدجك</a>
   </div>
   <div class="note"><span>صورك كلها ليكي، وعددها مفتوح</span><span>مفيش مصاريف تظهرلك فجأة</span><span>بتأكّدي يومك بمقدّم حسب الباكدج</span><span>محتارة؟ احكيلنا عن فرحك ونقولك اللي يناسبك بصراحة</span></div>
+<div class="cfband"><div><span class="tag">BOOKED</span><h3>حجزتي معانا؟ أكّدي يومك</h3><p>املي بيانات حجزك مرة واحدة: الباكدج، والمواعيد، وأرقامكم، ونثبّت ميعادك.</p></div><a class="btn gold" href="confirm.html">تأكيد الحجز</a></div>
 </div></section>
 
 <section class="closing"><div class="wrap">

@@ -235,3 +235,23 @@ footer .grow{flex:1}
   nav .links.open{top:60px}
 }
 @media(max-width:760px){.js .ribbon-progress{top:60px}}
+
+/* link from each package to the booking-confirmation page */
+.cflink{display:block;margin-top:10px;text-align:center;font-size:13px;font-weight:500;opacity:.8;color:var(--gold);text-decoration:none}
+.plan.hot .cflink,.tier12 .plan:not(.hot) .cflink{color:var(--gold2)}
+.cflink:hover{text-decoration:underline}
+.cfband{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:28px 0;padding:26px 28px;border-radius:20px;background:var(--maroon);background-image:var(--tx-grain);background-size:320px;color:#F4E8D6}
+.cfband .tag{font:600 12px "IBM Plex Sans Arabic";letter-spacing:3px;color:var(--gold2)}
+.cfband h3{font-size:30px;margin:4px 0 6px}
+.cfband p{margin:0;opacity:.85;max-width:560px}
+
+/* packages: what we cover (session, venue, prints) */
+.cover3{margin:34px 0}
+.cover3 .tag{font:600 12px "IBM Plex Sans Arabic";letter-spacing:3px;color:var(--gold)}
+.cover3 h3{font-size:30px;margin:4px 0 16px}
+.c3{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.c3 figure{margin:0;background:var(--paper);background-image:var(--tx-linen);background-size:320px;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -28px rgba(43,35,32,.35)}
+.c3 img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 30%;display:block;outline:1px solid rgba(243,212,185,.22);outline-offset:-1px}
+.c3 figcaption{padding:14px 18px 18px;font-size:15px;color:var(--muted)}
+.c3 figcaption b{display:block;font:700 24px Amiri,serif;color:var(--ink);margin-bottom:2px}
+@media(max-width:760px){.c3{grid-template-columns:1fr}}
