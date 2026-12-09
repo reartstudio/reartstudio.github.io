@@ -34,6 +34,18 @@
 .prod .btn{text-align:center;padding-inline:10px}
 .prod .tag{position:absolute;top:24px;right:24px;background:var(--maroon);color:#F8F1E1;font-size:12px;padding:4px 10px;border-radius:20px;z-index:1}
 @media(max-width:600px){.prods{gap:10px}.prod{padding:10px}.prod h3{font-size:17px}.prod p{font-size:12.5px}.prod .tag{top:16px;right:16px;font-size:11px}}
+/* store grid */
+.prods{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.prod{padding:10px!important;border-radius:14px}
+.prod img{aspect-ratio:1/1!important;margin-bottom:8px!important}
+.prod h3{font-size:15px!important;line-height:1.35;margin-bottom:2px}
+.prod>p:not(.pr):not(.till){display:none}
+.prod .pr{font-size:16px!important;margin:4px 0 0!important}.prod .pr s{font-size:12px!important}
+.prod .till{font-size:11px!important;margin-bottom:8px!important;line-height:1.4}
+.prod .btn{font-size:13px;padding:8px 6px!important;min-height:0}
+.prod .tag{top:14px!important;right:14px!important;font-size:10px!important;padding:3px 8px!important}
+@media(max-width:860px){.prods{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:600px){.prods{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}.prod h3{font-size:14px!important}}
 </style>
 </head>
 <body>
@@ -45,7 +57,7 @@
   <button class="menubtn" aria-label="القايمة" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
 </div></nav>
 
-<section id="more" style="padding-top:40px"><div class="wrap">
+<span id="expert"></span><section id="more" style="padding-top:40px"><div class="wrap">
   <span class="kicker">«نصلحها سوا» · فرح ندى 🎁</span>
   <h2>ندى عرفت هي عايزة إيه، ودورك انتي</h2><p class="lead" style="margin-top:10px">تابعتي ندى ٥ حلقات وهي بتختار ميكبها وفستانها وشعرها وبوكيهها وكعبها. الملفات دي نفس الطريقة، بس عليكي انتي.</p>
   <div class="prods">
@@ -58,7 +70,7 @@
       <p class="till free-only">لمدة ٢٤ ساعة بس، لحد ٩ ديسمبر الساعة ٥ مساءً</p>
       <p class="pr paid-only"><b>٤٥٠ جنيه</b></p>
       <p class="till paid-only">ملف PDF يوصلك على الواتساب</p>
-      <a class="btn" data-goatcounter-click="files-to-malaf" href="malaf.html">شوفي الملف وحمّليه</a>
+      <a class="btn" data-goatcounter-click="files-to-malaf" href="malaf.html">شوفي الملف</a>
     </div>
     <div class="card prod">
       <a href="book.html"><img src="assets/b_cover.jpg?v=pink" alt="غلاف دليل العروسة"></a>
@@ -68,15 +80,6 @@
       <p class="till">ملف PDF يوصلك على الواتساب</p>
       <a class="btn ghost" href="book.html">شوفي الدليل</a>
     </div>
-  </div>
-</div></section>
-
-
-<section id="expert" class="packages"><div class="wrap">
-  <span class="kicker">عايزة تبقي خبيرة؟</span>
-  <h2>ملف لكل اختيار، بشرح أكتر</h2>
-  <p class="lead" style="margin-top:10px">كل مصطلح بالعربي والإنجليزي، والنسب، وشرح كل اختيار بالتفصيل، علشان تتكلمي مع الأتيليه والميكب أرتست وانتي فاهمة.</p>
-  <div class="prods">
     <div class="card prod">
       <img src="assets/x_makeup.jpg" alt="غلاف ملف علم الميكب" loading="lazy">
       <h3>اختيار الميكب</h3>
@@ -112,6 +115,8 @@
   </div>
 </div></section>
 
+
+
 <footer><div class="wrap">
   <img src="assets/logo_white.png" alt="RE ArtStudio">
   <span class="latin">details matter</span>
@@ -128,4 +133,5 @@
 (function(){var end=new Date('2026-12-09T17:00:00+02:00');var paid=new Date()>=end;
 document.querySelectorAll(paid?'.free-only':'.paid-only').forEach(function(e){e.remove()});})();
 </script>
+<script data-goatcounter="https://reartstudio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
