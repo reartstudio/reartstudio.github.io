@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>محسن الكفراوي · خطة أول شهر</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f4f2ee"><meta property="og:title" content="محسن الكفراوي · خطة أول شهر"><meta property="og:description" content="20 ريل لأول شهر: الجدول، التصوير، والستوري بورد لكل ريل. مقترح للمراجعة."><meta property="og:image" content="brand-grid.jpg"><meta property="og:type" content="website"><style>@font-face{font-family:A;font-display:swap;src:url(font.ttf)}@font-face{font-family:A;src:url(font.ttf);font-weight:100 900;font-display:swap}
+:root{--ivory:#F4F3F0;--ink:#1C1D1F;--navy:#25324A;--stone:#B7B7B4;--wall:#E3E2DE;--mute:#55575C;--cut:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:500 17px/1.8 A,"Geeza Pro","Noto Sans Arabic",Tahoma,sans-serif;color:var(--ink);background:var(--wall);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+h1,h2,h3{font-weight:900;line-height:1.25;text-wrap:balance}
+h2{font-size:clamp(30px,6.4vw,52px);color:var(--navy);margin-bottom:18px}
+h3{font-size:21px;margin:40px 0 14px}
+p{max-width:62ch}
+.mute{color:var(--mute);font-size:16px;margin-bottom:26px}
+main{width:min(1080px,100% - 36px);margin:0 auto}
+section{padding:72px 0 8px}
+
+/* the hang tag: clipped top corners and a punched hole */
+.tag,.reel,.ses{background:var(--ivory);clip-path:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%,0 var(--cut));position:relative}
+.tag::before,.reel::before,.ses::before{content:"";position:absolute;top:12px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--wall);box-shadow:inset 0 0 0 1.5px var(--stone);z-index:2}
+
+.hero{min-height:92svh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 18px 48px}
+.hang{display:flex;flex-direction:column;align-items:center;transform-origin:50% 0;animation:drop 1.5s cubic-bezier(.2,.9,.3,1) both}
+.hang::before{content:"";width:1.5px;height:clamp(70px,13svh,130px);background:var(--ink)}
+.tag.big{--cut:26px;padding:54px clamp(34px,9vw,80px) 34px;filter:none}
+.tag.big::before{top:20px;width:16px;height:16px;margin-left:-8px}
+.tag.big p{font-weight:700;font-size:clamp(18px,4.4vw,24px);margin:0 auto}
+.tag.big h1{font-size:clamp(76px,23vw,150px);line-height:1.05;color:var(--navy);letter-spacing:-.01em}
+.sig{background:var(--ivory);border:1.5px solid var(--ink);font-weight:600;font-size:14px;padding:3px 14px;margin-top:-1px;transform:translateY(-50%)}
+@keyframes drop{0%{transform:translateY(-70%) rotate(0)}45%{transform:translateY(0) rotate(2.4deg)}65%{transform:rotate(-1.4deg)}82%{transform:rotate(.6deg)}100%{transform:none}}
+.lead{font-size:clamp(18px,4.6vw,23px);font-weight:600;line-height:1.7;max-width:30ch;margin-top:14px}
+.facts{list-style:none;display:flex;gap:10px;margin-top:30px;flex-wrap:wrap;justify-content:center}
+.facts li{background:var(--ivory);padding:12px 18px 10px;font-size:14px;font-weight:600;line-height:1.5;min-width:104px}
+.facts b{display:block;font-size:30px;font-weight:900;color:var(--navy);line-height:1.1}
+.draft{margin-top:auto;padding-top:34px;font-size:14.5px;color:var(--mute);font-weight:600}
+
+#nav{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:2px;background:rgba(227,226,222,.92);backdrop-filter:blur(10px);border-bottom:1.5px solid var(--stone);padding:8px 10px}
+#nav a{font-weight:700;font-size:14.5px;text-decoration:none;padding:7px 13px;white-space:nowrap}
+@media(max-width:520px){#nav{justify-content:space-between;padding:6px 6px;gap:0}#nav a{font-size:13px;padding:6px 7px}}
+#nav a.on{background:var(--navy);color:var(--ivory)}
+
+#plan .big{font-size:clamp(22px,5.4vw,32px);font-weight:700;line-height:1.55;max-width:26ch;margin-bottom:20px}
+.rules{list-style:none;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.rules li{background:var(--ivory);padding:16px 18px;border-right:5px solid var(--navy)}
+.rules b{display:block;font-weight:900;font-size:18px}
+.fm{list-style:none;display:grid;gap:14px}
+.fm li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;position:relative;padding-bottom:14px}
+.fm li::after{content:"";position:absolute;bottom:0;right:58px;height:5px;width:calc((100% - 58px)*var(--w));background:var(--navy)}
+.fm b{font-size:34px;font-weight:900;color:var(--navy);line-height:1.15;text-align:center}
+.fm strong{display:block;font-weight:800;font-size:18px}.fm span{color:var(--mute);font-size:15.5px}
+
+.month{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.month>b{font-size:13px;font-weight:700;color:var(--mute);text-align:center;padding-bottom:4px}
+.month>div,.month>a{min-height:84px;padding:6px 8px;position:relative;text-decoration:none;display:flex;flex-direction:column}
+.month>div{border:1.5px dashed var(--stone)}
+.month i{font-style:normal;font-size:12.5px;font-weight:600;color:var(--mute)}
+.month>a{background:var(--ivory);border-top:5px solid var(--navy)}
+.month>a:hover{background:#fff}
+.month strong{font-size:30px;font-weight:900;color:var(--navy);line-height:1.15}
+.month span{font-size:12.5px;font-weight:600;line-height:1.45}
+@media(max-width:720px){.month span{display:none}.month>div,.month>a{min-height:62px;padding:4px 6px;align-items:center}.month strong{font-size:24px}.month>b{font-size:11.5px}}
+
+.sesg{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.ses{padding:40px 20px 18px}
+.ses h3{margin:0;font-size:26px;color:var(--navy)}
+.ses .dl{font-weight:700;font-size:14.5px;border-bottom:1.5px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
+.ses ul{list-style:none}
+.ses li+li{border-top:1px solid var(--stone)}
+.ses label{display:grid;grid-template-columns:26px 1fr;gap:12px;padding:12px 0;cursor:pointer;align-items:start}
+.ses input{appearance:none;width:26px;height:26px;border:2px solid var(--ink);background:#fff;margin-top:4px;cursor:pointer;display:grid;place-items:center}
+.ses input:checked{background:var(--navy);border-color:var(--navy)}
+.ses input:checked::after{content:"";width:12px;height:7px;border:solid var(--ivory);border-width:0 0 3px 3px;transform:rotate(-45deg) translate(1px,-2px)}
+.ses span{font-size:15.5px;line-height:1.65;color:var(--mute)}
+.ses span a{display:block;font-weight:800;font-size:17px;color:var(--ink);text-decoration:none}
+.ses input:checked+span{opacity:.5}
+
+.ask{background:var(--navy);color:var(--ivory);margin:72px calc(50% - 50vw) 0;padding:64px max(18px,calc(50vw - 540px)) 56px}
+.ask h2{color:var(--ivory)}.ask h3{color:var(--ivory)}
+.ask ol{list-style:none;counter-reset:n;display:grid;gap:4px;max-width:760px}
+.ask ol li{counter-increment:n;display:block;padding:16px 56px 16px 0;position:relative;border-bottom:1px solid rgba(244,243,240,.22)}
+.ask ol li::before{content:counter(n);position:absolute;right:0;top:12px;font-size:34px;font-weight:900;line-height:1.2;width:40px;text-align:center}
+.ask ol b{display:block;font-weight:900;font-size:19px}
+.ask ul{list-style:none;display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));max-width:900px}
+.ask ul li{border:1.5px solid rgba(244,243,240,.4);padding:10px 14px;font-weight:600;font-size:16px}
+.ask a{text-underline-offset:4px}
+.cf{display:inline-block;border:1.5px dashed currentColor;padding:0 8px;font-weight:700;font-size:.86em;line-height:1.6;white-space:nowrap}
+
+.brand{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
+.brand figcaption{font-size:14.5px;font-weight:600;color:var(--mute);margin-top:8px}
+
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,470px),1fr))}
+.reel{display:grid;grid-template-columns:136px 1fr;gap:16px;padding:36px 16px 16px;scroll-margin-top:76px}
+.reel:target{box-shadow:inset 0 0 0 3px var(--navy)}
+.thumb{position:relative;align-self:start;display:block}
+.thumb img{aspect-ratio:9/16;object-fit:cover;width:100%}
+.no{position:absolute;top:0;right:0;background:var(--navy);color:var(--ivory);font-weight:900;font-size:22px;line-height:1;padding:8px 11px 7px;min-width:40px;text-align:center}
+.when{font-size:14px;font-weight:700;color:var(--mute);display:flex;gap:12px;flex-wrap:wrap}
+.when span{color:var(--navy)}
+.reel h3{margin:2px 0 6px;font-size:23px}
+.try{font-size:13.5px;font-weight:700;border:1.5px dashed var(--ink);display:inline-block;padding:1px 9px;margin-bottom:8px}
+.hook{font-weight:600;font-size:16.5px;line-height:1.7;margin-bottom:10px}
+.reel dl{font-size:14.5px;line-height:1.65;margin-bottom:14px}
+.reel dt{font-weight:800;display:inline}.reel dt::after{content:": "}
+.reel dd{display:inline;color:var(--mute)}.reel dd::after{content:"";display:block;margin-bottom:3px}
+.btn{display:inline-block;white-space:nowrap;background:var(--navy);color:var(--ivory);font-weight:800;font-size:15.5px;text-decoration:none;padding:10px 18px;min-height:44px}
+.btn:hover{background:var(--ink)}
+.reel details{margin-top:12px;font-size:15px}
+.reel summary{cursor:pointer;font-weight:700;padding:8px 0;min-height:44px}
+.reel details ul{padding-right:18px;color:var(--mute);line-height:1.75}
+.reel details li{margin-bottom:6px}
+@media(max-width:480px){.reel{grid-template-columns:104px 1fr;gap:13px;padding-inline:13px}.reel h3{font-size:20px}}
+footer{text-align:center;font-size:13.5px;font-weight:600;color:var(--mute);padding:70px 18px 40px}
+@media(prefers-reduced-motion:reduce){.hang{animation:none}html{scroll-behavior:auto}}
+</style></head><body>
+<nav id="nav"><a href="#plan">الخطة</a><a href="#cal">الجدول</a><a href="#shoot">التصوير</a><a href="#need">المطلوب منك</a><a href="#reels">الريلز</a></nav>
+<header class="hero"><div class="hang"><div class="tag big"><p>خطة أول شهر</p><h1>20 ريل</h1></div><p class="sig">محسن الكفراوي · ستايلست رجالي</p></div>
+<p class="lead">أول شهر ريلز بس. كل ريل مكتوب ومرسوم لقطة لقطة، عشان تصوّره لوحدك بالموبايل من غير ما تسأل حد.</p>
+<ul class="facts"><li><b>4</b>جلسات تصوير</li><li><b>6</b>أشكال للريل</li><li><b>2/1</b>أول نشر</li></ul>
+<p class="draft">ده مقترح للمراجعة. مفيش حاجة هتتنشر قبل موافقتك.</p></header>
+<main>
+<section id="plan"><h2>عايزين نوصل لإيه</h2>
+<p class="big">الشاب اللي محتار يلبس إيه يقف عند فيديوهاتك، يبعتها لصاحبه، وياخد رأيك.</p>
+<p>على 3 شهور: أعلى مشاهدات وتأثير نقدر نوصله. <b>مش هنوعدك برقم.</b> هنقيس كل ريل جنب أرقام حسابك نفسه: المشاهدات، وكام واحد بعته لحد، وكام واحد حفظه.</p>
+<h3>كل ريل ماشي على 5 قواعد</h3>
+<ul class="rules"><li><b>مشكلة واحدة.</b> حاجة الشاب بيقابلها في لبسه كل يوم.</li><li><b>الحل على جسمك.</b> أول 3 ثواني فيها الحركة، مش مقدمة.</li><li><b>قصير.</b> كل الريلز تحت 14 ثانية.</li><li><b>بصوتك.</b> من غير مزيكا، وصوت اللبس مسموع.</li><li><b>طلب واحد في الآخر.</b> ابعته لصاحبك.</li></ul>
+<h3>6 أشكال على الشهر</h3><ul class="fm"><li style="--w:1.00"><b>6</b><div><strong>حيلة بالإيد من غير قطع</strong><span>مشكلة بتتحل بحركة إيد قدام الكاميرا، لقطة واحدة.</span></div></li><li style="--w:0.67"><b>4</b><div><strong>قبل وبعد على تفصيلة قريبة</strong><span>تفصيلة صغيرة قريب، وشكلها قبل وبعد.</span></div></li><li style="--w:0.67"><b>4</b><div><strong>كام غلطة وتصحيحها</strong><span>غلطات شايفها كل يوم، وتصحيح كل واحدة على جسمك.</span></div></li><li style="--w:0.33"><b>2</b><div><strong>واحد ولا اتنين</strong><span>لبستين، والمتابع يختار في الكومنتات.</span></div></li><li style="--w:0.33"><b>2</b><div><strong>لبسة لمناسبة</strong><span>مناسبة معيّنة ولبستها قطعة قطعة.</span></div></li><li style="--w:0.33"><b>2</b><div><strong>سيب ده وخد ده</strong><span>قطعتين جنب بعض: دي لأ، ودي آه، وليه.</span></div></li></ul></section>
+
+<section id="cal"><h2>يناير: 5 ريلز كل أسبوع</h2><p class="mute">دوس على أي يوم تروح لريله. المواعيد ماشية لو جلسة 1 اتقفلت 29/12. لو اتأخرت، أول نشر يتأخر والباقي وراه.</p>
+<div class="month"><b>سبت</b><b>حد</b><b>اتنين</b><b>تلات</b><b>أربع</b><b>خميس</b><b>جمعة</b><a class="on" href="#r1"><i>2</i><strong>1</strong><span>طول البنطلون</span></a><a class="on" href="#r3"><i>3</i><strong>3</strong><span>تنية الكُم</span></a><div><i>4</i></div><a class="on" href="#r8"><i>5</i><strong>8</strong><span>الحزام والبنطلون الواقع</span></a><a class="on" href="#r9"><i>6</i><strong>9</strong><span>كتف الجاكيت: سيب ده وخد ده</span></a><a class="on" href="#r5"><i>7</i><strong>5</strong><span>لبستين وطول واحد</span></a><div><i>8</i></div><a class="on" href="#r10"><i>9</i><strong>10</strong><span>القميص جوه البنطلون</span></a><a class="on" href="#r18"><i>10</i><strong>18</strong><span>هودي الشتا: سيب ده وخد ده</span></a><div><i>11</i></div><a class="on" href="#r2"><i>12</i><strong>2</strong><span>رباط الكوتشي</span></a><a class="on" href="#r6"><i>13</i><strong>6</strong><span>لبس الإنترفيو</span></a><a class="on" href="#r13"><i>14</i><strong>13</strong><span>كُم الجاكيت</span></a><div><i>15</i></div><a class="on" href="#r4"><i>16</i><strong>4</strong><span>أسود ولا لون</span></a><a class="on" href="#r12"><i>17</i><strong>12</strong><span>لو جسمك مليان</span></a><div><i>18</i></div><a class="on" href="#r11"><i>19</i><strong>11</strong><span>الجينز فوق الكوتشي</span></a><a class="on" href="#r14"><i>20</i><strong>14</strong><span>فرح من غير بدلة</span></a><a class="on" href="#r15"><i>21</i><strong>15</strong><span>3 غلطات في اللبس الرسمي</span></a><div><i>22</i></div><a class="on" href="#r17"><i>23</i><strong>17</strong><span>اختبار 5 ثواني: التيشيرت</span></a><a class="on" href="#r16"><i>24</i><strong>16</strong><span>أول مرة تقابل أهلها</span></a><div><i>25</i></div><a class="on" href="#r7"><i>26</i><strong>7</strong><span>خطوبة صاحبك</span></a><a class="on" href="#r19"><i>27</i><strong>19</strong><span>الشراب</span></a><a class="on" href="#r20"><i>28</i><strong>20</strong><span>قميص مكرمش؟ بخار الدش</span></a><div><i>29</i></div></div></section>
+
+<section id="shoot"><h2>التصوير: 4 جلسات</h2>
+<p class="mute">نفس الأوضة ونفس النور، موبايل بالطول على حامل، ومايك على الصدر. كل لقطة مرتين. علّم على اللي جهّزته، والعلامة بتتحفظ على موبايلك.</p>
+<div class="sesg"><div class="ses"><h3>جلسة 1</h3><p class="dl">تتقفل 29/12</p><ul><li><label><input type="checkbox" data-k="s1"><span><a href="#r1">طول البنطلون</a>بنطلون طويل، جزمة، تيشيرت سادة</span></label></li><li><label><input type="checkbox" data-k="s3"><span><a href="#r3">تنية الكُم</a>قميص غامق سادة بكُم طويل</span></label></li><li><label><input type="checkbox" data-k="s8"><span><a href="#r8">الحزام والبنطلون الواقع</a>بنطلون وحزام، كرسي عالي</span></label></li><li><label><input type="checkbox" data-k="s9"><span><a href="#r9">كتف الجاكيت: سيب ده وخد ده</a>جاكيتين: واحد كتفه واسع وواحد مظبوط</span></label></li><li><label><input type="checkbox" data-k="s5"><span><a href="#r5">لبستين وطول واحد</a>لبستين بنفس لون البنطلون</span></label></li><li><label><input type="checkbox" data-k="s10"><span><a href="#r10">القميص جوه البنطلون</a>قميص وبنطلون وحزام، كرسي</span></label></li></ul></div><div class="ses"><h3>جلسة 2</h3><p class="dl">قبل 7/1</p><ul><li><label><input type="checkbox" data-k="s18"><span><a href="#r18">هودي الشتا: سيب ده وخد ده</a>هوديين من غير لوجو، تيشيرت أبيض</span></label></li><li><label><input type="checkbox" data-k="s2"><span><a href="#r2">رباط الكوتشي</a>كوتشي أبيض برباط غامق، كرسي صغير</span></label></li><li><label><input type="checkbox" data-k="s6"><span><a href="#r6">لبس الإنترفيو</a>قميصين وبنطلونين، جاكيت، كرسي من غير مساند</span></label></li><li><label><input type="checkbox" data-k="s13"><span><a href="#r13">كُم الجاكيت</a>جاكيتين، قميص</span></label></li></ul></div><div class="ses"><h3>جلسة 3</h3><p class="dl">قبل 14/1</p><ul><li><label><input type="checkbox" data-k="s4"><span><a href="#r4">أسود ولا لون</a>تيشيرت وبنطلون وجزمة سود، قميص أسود، قميص فاتح، كرسي</span></label></li><li><label><input type="checkbox" data-k="s12"><span><a href="#r12">لو جسمك مليان</a>لبستين: واسعة ومظبوطة (اختيارك)</span></label></li><li><label><input type="checkbox" data-k="s11"><span><a href="#r11">الجينز فوق الكوتشي</a>جينز طويل، كوتشي فاتح، كرسي</span></label></li><li><label><input type="checkbox" data-k="s14"><span><a href="#r14">فرح من غير بدلة</a>بدلة، بليزر، بنطلون، قميص، جزمة، كوتشي رياضي</span></label></li><li><label><input type="checkbox" data-k="s15"><span><a href="#r15">3 غلطات في اللبس الرسمي</a>حزامين، جزمة، كرافتة، جاكيت بزرارين</span></label></li></ul></div><div class="ses"><h3>جلسة 4</h3><p class="dl">20–21/1</p><ul><li><label><input type="checkbox" data-k="s17"><span><a href="#r17">اختبار 5 ثواني: التيشيرت</a>تيشيرتين سادة نفس اللون (قصير وأطول)، بنطلون بحزام</span></label></li><li><label><input type="checkbox" data-k="s16"><span><a href="#r16">أول مرة تقابل أهلها</a>لبسة غلط ولبسة صح للزيارة (اختيارك)</span></label></li><li><label><input type="checkbox" data-k="s7"><span><a href="#r7">خطوبة صاحبك</a>جاكيت، قميص، بنطلون، جزمة، كرافتة</span></label></li><li><label><input type="checkbox" data-k="s19"><span><a href="#r19">الشراب</a>لبس رسمي، شراب أبيض وشراب غامق</span></label></li><li><label><input type="checkbox" data-k="s20"><span><a href="#r20">قميص مكرمش؟ بخار الدش</a>قميص قطن مكرمش، شمّاعة، حمّام فيه مية سخنة</span></label></li></ul></div></div></section>
+
+<section id="need" class="ask"><h2>المطلوب منك</h2>
+<ol><li><b>تأكّد الكلام.</b> أي جملة عليها <span class="cf">محسن يأكد</span> دي قاعدة لبس أو رأي كتبناه على لسانك. ماتتصورش قبل ما تقول آه أو تعدّلها.</li><li><b>جرّب الحيل قبل الجلسة.</b> أي حيلة مابتثبتش مع القعدة والحركة مابتتصورش.</li><li><b>تجربتين مهمين.</b> <a href="#r17">اختبار التيشيرت</a> و<a href="#r20">بخار الدش</a>. لو واحد مانفعش بنبدّله.</li><li><b>أرقام الحساب.</b> سكرين شوت لتبويب الريلز بعدد المشاهدات، وصلاحية رسمية على الأكونت من غير باسورد.</li><li><b>أول جلسة تصوير تتقفل 29/12.</b> لو اتأخرت، أول نشر يتأخر.</li><li><b>موافقتك على صورك.</b> مش هنستخدم صورة ليك في أي تصميم من غير ما توافق.</li></ol>
+<h3>وإحنا ملتزمين بإيه</h3><ul><li>مفيش وعد برقم.</li><li>مفيش كلام على جسم حد أو شكله. رأينا في اللبس بس.</li><li>مفيش أسعار ولا مقاسات من عندنا.</li><li>أي حاجة مدفوعة من براند تتكتب إنها إعلان.</li><li>إنت بتوافق قبل أي نشر.</li></ul>
+<h3>هنقيس إيه</h3><p>كل شهر تقرير بالأرقام، وأحسن 3 وأضعف 3، وإيه اللي هيتغير. بعد أول 7 أيام من كل ريل بنقرر نكرر شكله ولا نبدّله.</p></section>
+<section id="brand"><h2>شكل الحساب</h2><p class="mute">كل كلمة على تيكيت لبس معلّق. عاجي وحبر، ولون واحد هو كحلي قميصك. الصور من ريلزك المنشورة، للتوضيح بس.</p><div class="brand"><figure><a href="brand-grid.jpg"><img src="brand-grid.jpg" alt="شكل الصفحة بعد أول 9 بوستات" loading="lazy"></a><figcaption>شكل الصفحة بعد أول 9 بوستات</figcaption></figure><figure><a href="brand-cover.jpg"><img src="brand-cover.jpg" alt="غلاف ريل «1 ولا 2؟»" loading="lazy"></a><figcaption>غلاف ريل «1 ولا 2؟»</figcaption></figure></div></section>
+<section id="reels"><h2>الريلز العشرين</h2><p class="mute">مترتبين بميعاد النشر. الرسم للتوضيح، مش إنت ولا لبسك.</p>
+<div class="grid"><article class="reel" id="r1">
+<a class="thumb" href="reel01.html" aria-label="افتح ريل 1"><img src="reel01-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">1</span></a>
+<div class="rb"><p class="when">السبت 2/1<span>12.2 ثانية</span></p>
+<h3>طول البنطلون</h3>
+
+<p class="hook">«البنطلون متكوّم على الجزمة؟ شوف هنا.»</p>
+<dl><dt>الشكل</dt><dd>قبل وبعد على تفصيلة قريبة</dd><dt>هتجيب</dt><dd>بنطلون طويل، جزمة، تيشيرت سادة</dd></dl>
+<a class="btn" href="reel01.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>بنطلونك متكوّم على الجزمة. تتنيه وتمشي.</b> الموبايل بالطول على حامل، ونور ثابت على رجلك. لزقة تحت رجلك، ولزقتين للحامل (1 و2).</li><li><b>قبلها:</b> جرّب التنية وامشي بيها. ثبتت؟ افردها وابدأ. ماثبتتش؟ ماتصوّرش وقول. وأكّد: التنية حلّك؟ و«البنطلون يلمس الجزمة، ما يتكوّمش عليها» رأيك؟</li><li><b>اللبس:</b> بنطلون طويل، جزمة نضيفة لونها باين، تيشيرت سادة.</li><li><b>كل لقطة مرتين</b> (في 3 افرد التنية بينهم).</li><li><b>1</b> حامل قريب من الأرض، من تحت الركبة للأرض: قدّم رجل نص خطوة وافردها، اتني التانية من غير ما تقعد (إيدك داخلة من فوق)، امسك الزيادة، عِد لحد أربعة، ارفع القماش لحد ما الجزمة تبان، عِد تاني، وسيبها.</li><li><b>2</b> حامل عند وسطك: جسمك كله، واقف ساكت وعِد لحد خمسة.</li><li><b>3</b> من الجنب: اتني طرف البنطلون مرة في الرجل القريبة من الكاميرا، قوم اقف، وبعدها التانية زيها.</li><li><b>4</b> نفس مكان 2 ونفس الوقفة والعدّ.</li><li><b>5</b> مكان 1: ارجع تلات خطوات صغيرة، امشي على مهلك للزقة، واقف ثانية ورجلك لقدام.</li><li>عِد في سرّك، والكلام بعدها.</li></ul></details></div>
+</article><article class="reel" id="r3">
+<a class="thumb" href="reel03.html" aria-label="افتح ريل 3"><img src="reel03-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">3</span></a>
+<div class="rb"><p class="when">الأحد 3/1<span>12.5 ثانية</span></p>
+<h3>تنية الكُم</h3>
+
+<p class="hook">«كُم القميص بينزل كل شوية؟ جرّب دي.»</p>
+<dl><dt>الشكل</dt><dd>حيلة بالإيد من غير قطع</dd><dt>هتجيب</dt><dd>قميص غامق سادة بكُم طويل</dd></dl>
+<a class="btn" href="reel03.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>كُم قميصك بينزل؟</b> البس قميص غامق سادة بكُم طويل.</li><li><b>المكان:</b> اقف قدام حيطة فاتحة والنور من قدامك.</li><li><b>الموبايل:</b> بالطول، 4K، على حامل في ارتفاع كوعك.</li><li>علّم مكانه ومكان رجلك بلزق.</li><li>الكادر من فوق الكوع للصوابع، من غير وشك.</li><li><b>وقفتك:</b> دراعك الشمال بعيد عن جسمك شبر، ووراه الحيطة.</li><li><b>قبلها:</b> جرّب خطوات لقطة 2.</li><li>اتأكد إن إيدك باينة.</li><li>التنية ماثبتتش وإنت بتتحرك وبتقعد؟ ماتصوّرش وقول لنا.</li><li><b>كل لقطة مرتين، من غير كلام.</b></li><li><b>قبل 1:</b> شمّر كُمك زي كل يوم.</li><li><b>1</b> دراعك جنبك: هزّه لحد ما الكُم ينزل.</li><li><b>قبل 2:</b> افرد الكُم.</li><li>زرّر الأسورة بس.</li><li><b>2</b> دراعك متني قدام صدرك. من غير ما توقّف، وبسرعتك العادية:</li><li>فك زرار الأسورة.</li><li>اسحب الأسورة فوق الكوع.</li><li>اتني طرف الكُم المقلوب لنص الأسورة.</li><li>سيب جزء صغير من الأسورة باين.</li><li><b>قبل 3:</b> سيب الكُم متني.</li><li><b>3</b> دراعك جنبك: هزّه وعد لتلاتة.</li><li>اتني كوعك قدام صدرك.</li><li>نزّل دراعك جنبك.</li></ul></details></div>
+</article><article class="reel" id="r8">
+<a class="thumb" href="reel08.html" aria-label="افتح ريل 8"><img src="reel08-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">8</span></a>
+<div class="rb"><p class="when">التلات 5/1<span>11.8 ثانية</span></p>
+<h3>الحزام والبنطلون الواقع</h3>
+
+<p class="hook">«كل شوية بترفع البنطلون؟»</p>
+<dl><dt>الشكل</dt><dd>حيلة بالإيد من غير قطع</dd><dt>هتجيب</dt><dd>بنطلون وحزام، كرسي عالي</dd></dl>
+<a class="btn" href="reel08.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>بنطلونك بيقع؟</b></li><li><b>الموبايل:</b> ثبّته بالطول على حامل عند وسطك. صوّر 4K من تحت صدرك لنص فخدك.</li><li><b>الأرض:</b> حط لزقة لرجليك، ولزقة خطوة لقدام، ولزقة للحامل.</li><li><b>الكرسي:</b> كرسي بار عالي، وراك من الأول.</li><li><b>اللبس:</b> بنطلون واسع شوية، وحزام بمسمار، وتيشيرت سادة جوه.</li><li><b>الحيلة:</b> المسمار يعدّي من عروة الزرار. بعدها الحزام يتقفل.</li><li><b>قبلها:</b> جرّب القعدة بالحيلة. قول لنا الزرار مقفول ولا مفتوح. لو البنطلون نزل والحيلة مركّبة، أو الحزام ضايقك أو صعب يتفتح، ماتصوّرش.</li><li><b>تجربة:</b> صوّر من مكان الحامل 3 ثواني. كبّر على قفل الحزام. المسمار مش باين؟ قرّب الحامل للقطة 2 بس.</li><li><b>كل لقطة مرتين.</b> سجّل قبل ما تتحرك.</li><li><b>1:</b> الحزام من غير الحيلة. ارفع البنطلون النازل لوحده. امشي خطوة وارجع.</li><li><b>2:</b> اقفل الحزام بالحيلة. افتحه قبل المرة التانية.</li><li><b>3:</b> إيديك جنبك. اقعد وقوم. الحزام يفضل في الصورة.</li><li><b>4:</b> الحزام بالحيلة وإيديك جنبك. امشي خطوة وارجع.</li></ul></details></div>
+</article><article class="reel" id="r9">
+<a class="thumb" href="reel09.html" aria-label="افتح ريل 9"><img src="reel09-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">9</span></a>
+<div class="rb"><p class="when">الأربع 6/1<span>8.9 ثانية</span></p>
+<h3>كتف الجاكيت: سيب ده وخد ده</h3>
+
+<p class="hook">«هتشتري جاكيت أكبر من كتفك؟»</p>
+<dl><dt>الشكل</dt><dd>سيب ده وخد ده</dd><dt>هتجيب</dt><dd>جاكيتين: واحد كتفه واسع وواحد مظبوط</dd></dl>
+<a class="btn" href="reel09.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li>هات حامل، وقميص سادة، ولزق.</li><li><b>جاكيتين</b> رمادي أو كحلي فاتح: واحد كتفه نازل، وواحد مظبوط. اكتب مقاسهم.</li><li><b>الخياطة</b> اللي الكُم راكب فيها. رأيك إنها تقف عند آخر عضمة الكتف؟ لو لأ، ماتصوّرش.</li><li>حيطة فاتحة، ونور من الجنب.</li><li><b>الحامل:</b> بالطول، كاميرا خلفية بارتفاع كتفك، من رقبتك لنص دراعك، من غير وش.</li><li><b>تجربة:</b> صوّر 3 ثواني بكل جاكيت وشوفهم.</li><li>العضمة مش في نص الشاشة؟ حرّك الحامل.</li><li>خياطة المظبوط بعيدة عنها؟ غيّر الجاكيت.</li><li><b>علّم</b> مكان رجلك والحامل باللزق.</li><li><b>لقطة 1</b> (النازل): مرّر صباعك اليمين على كتفك الشمال من آخر العضمة للخياطة.</li><li><b>لقطة 2</b> (المظبوط): كرّر نفس الحركة، حتى لو الحركة صغيرة جدًا.</li><li>اثبت ثانية أول وآخر اللقطة.</li><li>كوعك لتحت.</li><li>ماتشدش القماش.</li><li>عينك ماتروحش على كتفك.</li><li>كل لقطة مرتين.</li><li><b>سجّل بعدين:</b></li><li>«هتشتري جاكيت أكبر من كتفك؟» مرتين.</li><li>«هنا الخياطة نازلة على الدراع.»</li><li>«الخياطة تقف عند آخر عضمة الكتف.»</li><li>«ابعته لصاحبك قبل ما يشتري جاكيت.»</li><li>«سيب الجاكيت ده، وخد ده.»</li></ul></details></div>
+</article><article class="reel" id="r5">
+<a class="thumb" href="reel05.html" aria-label="افتح ريل 5"><img src="reel05-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">5</span></a>
+<div class="rb"><p class="when">الخميس 7/1<span>13.1 ثانية</span></p>
+<h3>لبستين وطول واحد</h3>
+
+<p class="hook">«واحدة من اللبستين دول بتاكل من طولي.» <span class="cf">محسن يأكد</span></p>
+<dl><dt>الشكل</dt><dd>كام غلطة وتصحيحها</dd><dt>هتجيب</dt><dd>لبستين بنفس لون البنطلون</dd></dl>
+<a class="btn" href="reel05.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>قبلها:</b> رد على أسئلة آخر الملف.</li><li><b>اللبس:</b> نفس التيشيرت والجزمة ولون البنطلون.</li><li><b>(أ):</b> التيشيرت بره، بنطلون طويل متكوّم، من غير حزام.</li><li><b>(ب):</b> التيشيرت جوه، حزام باين، طرف البنطلون يلمس الجزمة.</li><li><b>الحيطة:</b> ضهرك ليها. علّم فوق راسك. الزق هناك لزقة بالعرض. علّم كعبك. الزق على الأرض لزقة بداية، تلات كفوف من كعبك.</li><li><b>الموبايل:</b> بالطول على حامل عند وسطك، كاميرا ورا. ثبّت التركيز والنور.</li><li><b>تجربة:</b> صوّر ثانيتين: إنت في النص؟ راسك تحت العنوان؟ طرف البنطلون فوق الكابشن؟ جزمتك باينة؟</li><li><b>لقطة 1 (أ):</b> اضغط تسجيل.</li><li>1. ادخل من لزقة البداية بتلات خطوات.</li><li>2. اقف على علامة الكعب.</li><li>3. <b>عِد لتمانية.</b></li><li>4. المس اللزقة بصباعك.</li><li>5. نزّل إيدك.</li><li>6. حط إيد على وسطك.</li><li>7. عِد لاتنين.</li><li>8. ارفع البنطلون شبر من فوق الركبة.</li><li>9. سيبه.</li><li><b>لقطة 2:</b> البس (ب) والتيشيرت بره. اضغط تسجيل. ارجع لعلامة الكعب. دخّل التيشيرت في ثانيتين.</li><li><b>لقطة 3 (ب):</b> كرّر لقطة 1.</li><li>كل لقطة مرتين. وقّف بعد كل مرة. الكلام بعدين. <b>سيب الحامل مكانه.</b></li></ul></details></div>
+</article><article class="reel" id="r10">
+<a class="thumb" href="reel10.html" aria-label="افتح ريل 10"><img src="reel10-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">10</span></a>
+<div class="rb"><p class="when">السبت 9/1<span>12.6 ثانية</span></p>
+<h3>القميص جوه البنطلون</h3>
+
+<p class="hook">«قعدت والقميص طلع؟ اعمل التنية دي.»</p>
+<dl><dt>الشكل</dt><dd>حيلة بالإيد من غير قطع</dd><dt>هتجيب</dt><dd>قميص وبنطلون وحزام، كرسي</dd></dl>
+<a class="btn" href="reel10.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>بتقعد وقميصك يطلع؟</b> هات حامل موبايل، وكرسي من غير مساند، ولزق ورق.</li><li><b>اللبس:</b> قميص سادة واسع شوية، وفانلة، وبنطلون، وحزام.</li><li><b>قبلها</b></li><li>- جرّب التنية.</li><li>- اعمل 3 مرات قعدة وقومة ورفعة دراع.</li><li>- القميص طلع؟ كلّمنا قبل التصوير.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع وسطك.</li><li>- خلّي الصورة من راسك لركبتك، وربع الشاشة فاضي فوقك.</li><li>- علّم مكان الموبايل والكرسي ورجلك.</li><li><b>1 · من غير تنية (3 مرات)</b></li><li>- اقعد.</li><li>- قوم.</li><li>- امسك زيادة القماش في جنبك من غير سحب.</li><li>- سيبها.</li><li>- ارفع دراعك.</li><li><b>2 · التنية</b></li><li>- قرّب الموبايل على وسطك.</li><li>- خلّي جنبك الشمال ناحيته، والزرار باين.</li><li>- افتح الزرار.</li><li>- افتح الحزام، والسحّاب مقفول.</li><li>- اتني الزيادة من الجنبين لورا.</li><li>- اقفل الزرار.</li><li>- اقفل الحزام.</li><li><b>3 · الاختبار (ماتلمسش القميص)</b></li><li>- رجّع الموبايل على العلامة.</li><li>- 3 مرات: قعدة، وقومة، ورفع الدراعين ونزولهم.</li><li>- بعدها اقعد.</li><li>- ابدأ قوم.</li><li><b>كل لقطة</b> سجّلها مرتين. المونتير بياخد آخر مرة. الكلام بعدين.</li><li><b>كلّمنا</b> لو القميص مانفخش في 1، أو طلع في 3.</li></ul></details></div>
+</article><article class="reel" id="r18">
+<a class="thumb" href="reel18.html" aria-label="افتح ريل 18"><img src="reel18-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">18</span></a>
+<div class="rb"><p class="when">الأحد 10/1<span>14.0 ثانية</span></p>
+<h3>هودي الشتا: سيب ده وخد ده</h3>
+
+<p class="hook">«هودي الشتا: سيب ده، وخد ده.»</p>
+<dl><dt>الشكل</dt><dd>سيب ده وخد ده</dd><dt>هتجيب</dt><dd>هوديين من غير لوجو، تيشيرت أبيض</dd></dl>
+<a class="btn" href="reel18.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>سيب ده وخد ده.</b> هات حامل موبايل، وكرسي، ولزق ورق.</li><li><b>اللبس:</b> هودي كتفه واقع، وهودي كتفه مظبوط، من غير لوجو، وتيشيرت أبيض تحت الهوديين، ونفس البنطلون.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع صدرك.</li><li>- علّم مكان رجليك باللزق.</li><li>- حط الكرسي ورا رجليك.</li><li>- علّم مكانه باللزق.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · الهودي الغلط</b></li><li>- ادخل على العلامة.</li><li>- مشّي صباعك على خياطة كتفك اليمين.</li><li>- ارفع دراعك اليمين ونزّله.</li><li>- امسك القماش عند وسطك.</li><li>- شوف الكاميرا.</li><li>- ارجع خطوة.</li><li>- قدّم خطوة.</li><li><b>2 · الهودي الصح</b></li><li>- غيّر الهودي برّه الصورة.</li><li>- ادخل على العلامة.</li><li>- مشّي صباعك على خياطة كتفك اليمين.</li><li>- ارفع دراعك اليمين ونزّله.</li><li>- امسك القماش عند وسطك.</li><li>- شوف الكاميرا.</li><li>- ارجع خطوة.</li><li>- قدّم خطوة.</li><li><b>كل لقطة</b> مرتين. الحامل مايتحركش. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r2">
+<a class="thumb" href="reel02.html" aria-label="افتح ريل 2"><img src="reel02-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">2</span></a>
+<div class="rb"><p class="when">التلات 12/1<span>11.4 ثانية</span></p>
+<h3>رباط الكوتشي</h3>
+
+<p class="hook">«رباط الكوتشي بيتداس؟ خبّيه كده.»</p>
+<dl><dt>الشكل</dt><dd>حيلة بالإيد من غير قطع</dd><dt>هتجيب</dt><dd>كوتشي أبيض برباط غامق، كرسي صغير</dd></dl>
+<a class="btn" href="reel02.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>رباط الكوتشي بيتداس؟</b> هات حامل موبايل، وكرسي صغير، ولزق ورق، وكوتشي رباطه لونه غير لونه.</li><li><b>قبلها</b></li><li>- جرّب تخبّي الفيونكة.</li><li>- نط مرتين.</li><li>- الفيونكة خرجت؟ كلّمنا قبل التصوير.</li><li><b>المكان</b></li><li>- حط الموبايل بالطول، قريب من الأرض، قدام رجلك.</li><li>- صوّر من تحت الركبة للأرض.</li><li>- علّم مكان الحامل والكرسي ورجلك.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · الرباط فاكك</b></li><li>- فك رباط الرجل اللي ناحية الموبايل.</li><li>- دوس على طرف رباطك بالرجل التانية.</li><li>- ارفع رجلك ببطء لحد ما الرباط يشد.</li><li><b>2 · الحيلة (اقعد، ورجلك اللي ناحية الموبايل على العلامة)</b></li><li>- اربط فيونكة.</li><li>- دخّل الدايرتين تحت تقاطع الرباط.</li><li>- دخّل الطرفين في نفس المكان.</li><li>- شيل إيدك.</li><li>- قبل المرة التانية: فك الفيونكة.</li><li><b>3 · الاختبار</b></li><li>- شيل الكرسي من ورا.</li><li>- نط نطتين صغيرين.</li><li>- ارجع خطوة.</li><li>- ارجع للعلامة.</li><li>- ارفع طرف رجلك زي أول لقطة.</li><li><b>كل لقطة</b> سجّلها مرتين. المونتير بياخد آخر تكرار. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r6">
+<a class="thumb" href="reel06.html" aria-label="افتح ريل 6"><img src="reel06-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">6</span></a>
+<div class="rb"><p class="when">الأربع 13/1<span>13.8 ثانية</span></p>
+<h3>لبس الإنترفيو</h3>
+
+<p class="hook">«إنترفيو بكرة، تلبس ده ولا ده؟»</p>
+<dl><dt>الشكل</dt><dd>واحد ولا اتنين</dd><dt>هتجيب</dt><dd>قميصين وبنطلونين، جاكيت، كرسي من غير مساند</dd></dl>
+<a class="btn" href="reel06.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>عندك إنترفيو ومحتار؟</b> هات حامل موبايل، وكرسي من غير مساند، ولزق ورق.</li><li><b>اللبس</b></li><li>- لبسة 1: قميص وبنطلون وجاكيت.</li><li>- لبسة 2: قميص وبنطلون من غير جاكيت.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع وسطك.</li><li>- بيّن من راسك لجزمتك.</li><li>- سيب ربع الشاشة فاضي فوقك.</li><li>- علّم مكان الموبايل والكرسي ورجلك.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · بلبسة 1 (الجاكيت مفتوح لحد الآخر)</b></li><li>- عدّل الياقة.</li><li>- قدّم خطوة.</li><li>- ارجع.</li><li>- اقعد على الكرسي.</li><li>- قوم.</li><li>- عدّل الياقة.</li><li><b>2 · بلبسة 2</b></li><li>- عدّل الياقة.</li><li>- قدّم خطوة.</li><li>- ارجع.</li><li>- اقعد على الكرسي.</li><li>- قوم.</li><li>- عدّل الياقة.</li><li><b>كل لقطة</b> مرتين. المونتير بياخد آخر تكرار. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r13">
+<a class="thumb" href="reel13.html" aria-label="افتح ريل 13"><img src="reel13-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">13</span></a>
+<div class="rb"><p class="when">الخميس 14/1<span>14.0 ثانية</span></p>
+<h3>كُم الجاكيت</h3>
+
+<p class="hook">«كُم الجاكيت مغطّي إيدك؟ ده محتاج يتظبط.»</p>
+<dl><dt>الشكل</dt><dd>قبل وبعد على تفصيلة قريبة</dd><dt>هتجيب</dt><dd>جاكيتين، قميص</dd></dl>
+<a class="btn" href="reel13.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>كُم الجاكيت.</b> هات حامل موبايل، ولزق ورق.</li><li><b>اللبس:</b> قميص بكُم لونه غير الجاكيت، وجاكيت كُمّه نازل على الإيد، وجاكيت كُمّه مظبوط، وساعة في إيدك الشمال.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع وسطك.</li><li>- علّم مكان رجليك باللزق.</li><li>- وقف بجنبك الشمال للموبايل.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · بالكُم النازل</b></li><li>- البس القميص والجاكيت النازل والساعة.</li><li>- سيب دراعك الشمال تحت.</li><li>- هزّ إيدك هزّة صغيرة.</li><li>- مد إيدك كأنك بتسلّم.</li><li>- نزّلها.</li><li><b>2 · الإيد بتختفي (بنفس الجاكيت)</b></li><li>- ابدأ ونص كفك جوه الكُم.</li><li>- اسحب إيدك لحد ما تختفي.</li><li><b>3 · علامة الترزي</b></li><li>- ارفع طرف الكُم لحد عضمة الرسغ.</li><li>- ثبّته بصوابعك.</li><li><b>4 · بالمظبوط</b></li><li>- غيّر للجاكيت المظبوط برّه الصورة.</li><li>- اسحب كُم القميص لحد ما يبان.</li><li>- سيب دراعك تحت.</li><li>- مد إيدك كأنك بتسلّم.</li><li>- شوف ساعتك.</li><li>- نزّلها.</li><li><b>كل لقطة</b> مرتين. الموبايل مايتحركش. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r4">
+<a class="thumb" href="reel04.html" aria-label="افتح ريل 4"><img src="reel04-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">4</span></a>
+<div class="rb"><p class="when">السبت 16/1<span>12.4 ثانية</span></p>
+<h3>أسود ولا لون</h3>
+
+<p class="hook">«أسود كامل ولا لون يكسره؟»</p>
+<dl><dt>الشكل</dt><dd>واحد ولا اتنين</dd><dt>هتجيب</dt><dd>تيشيرت وبنطلون وجزمة سود، قميص أسود، قميص فاتح، كرسي</dd></dl>
+<a class="btn" href="reel04.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>عزومة عيلة، وأسود في أسود؟</b> هات حامل موبايل، وكرسي، ولزق ورق.</li><li><b>اللبس</b></li><li>- البس تيشيرت وبنطلون وجزمة سود.</li><li>- البس قميص أسود مفتوح فوقهم.</li><li>- حط قميص فاتح على الكرسي، برّه الصورة.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع وسطك.</li><li>- بيّن من راسك لجزمتك.</li><li>- سيب ربع الشاشة فاضي فوقك.</li><li>- علّم مكان الموبايل ورجلك.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>اللقطة (متصلة)</b></li><li>- عدّل ياقة القميص الأسود.</li><li>- قدّم خطوة.</li><li>- ارجع للعلامة.</li><li>- اقلع القميص الأسود.</li><li>- البس الفاتح.</li><li>- عدّل الياقة بنفس الحركة.</li><li>- قدّم خطوة.</li><li>- ارجع.</li><li><b>قبل المرة التانية</b></li><li>- اقلع الفاتح.</li><li>- البس القميص الأسود تاني.</li><li>- رجّع الفاتح على الكرسي.</li><li><b>سجّل مرتين.</b> المونتير بياخد آخر تكرار. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r12">
+<a class="thumb" href="reel12.html" aria-label="افتح ريل 12"><img src="reel12-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">12</span></a>
+<div class="rb"><p class="when">الأحد 17/1<span>14.0 ثانية</span></p>
+<h3>لو جسمك مليان</h3>
+
+<p class="hook">«واحدة من اللبستين دول بتبيّنّي أعرض.»</p>
+<dl><dt>الشكل</dt><dd>كام غلطة وتصحيحها</dd><dt>هتجيب</dt><dd>لبستين: واسعة ومظبوطة (اختيارك)</dd></dl>
+<a class="btn" href="reel12.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>لو جسمك مليان.</b> هات حامل موبايل، ولزق ورق، وكرسي.</li><li><b>اللبس:</b> قميص واسع جدًا، وقميص على قدك من غير شدّ، وبنطلون متكوّم، وبنطلون طوله مظبوط، وجزمة.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع وسطك.</li><li>- علّم مكان رجليك باللزق.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · بالواسع والمتكوّم</b></li><li>- ادخل على العلامة.</li><li>- حط صباعك على أعرض نقطة في جنبك.</li><li>- ارفع دراعك ونزّله.</li><li><b>2 · غيّر القميص بس</b></li><li>- ادخل على العلامة.</li><li>- حط صباعك على نفس النقطة.</li><li>- ارفع دراعك ونزّله.</li><li><b>3 · غيّر البنطلون</b></li><li>- ادخل على العلامة.</li><li>- ارفع رجلك شوية.</li><li><b>4 · بالمظبوط</b></li><li>- ادخل على العلامة.</li><li>- حط صباعك على نفس النقطة.</li><li>- ارفع دراعك ونزّله.</li><li>- اقعد وقوم.</li><li>- ارجع خطوة وقرّب.</li><li><b>كل لقطة</b> مرتين. الحامل مايتحركش. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r11">
+<a class="thumb" href="reel11.html" aria-label="افتح ريل 11"><img src="reel11-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">11</span></a>
+<div class="rb"><p class="when">التلات 19/1<span>13.4 ثانية</span></p>
+<h3>الجينز فوق الكوتشي</h3>
+
+<p class="hook">«الجينز مغطّي نص الكوتشي؟ شوف إيدي.»</p>
+<dl><dt>الشكل</dt><dd>حيلة بالإيد من غير قطع</dd><dt>هتجيب</dt><dd>جينز طويل، كوتشي فاتح، كرسي</dd></dl>
+<a class="btn" href="reel11.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>الجينز مغطّي الكوتشي؟</b> هات حامل موبايل، وكرسي، ولزق ورق.</li><li><b>اللبس:</b> جينز طويل، وكوتشي لونه فاتح.</li><li><b>قبلها</b></li><li>- اتني الزيادة لجوّه.</li><li>- امشي خطوتين.</li><li>- اقعد وقوم.</li><li>- التنية اتفتحت؟ كلّمنا قبل التصوير.</li><li>- افردها تاني.</li><li><b>المكان</b></li><li>- حط الموبايل بالطول، قريب من الأرض.</li><li>- خلّيه من جنب رجلك اليمين بميل.</li><li>- صوّر من تحت الركبة للأرض.</li><li>- علّم مكان الموبايل والكرسي ورجلك.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · المشكلة</b></li><li>- اسحب قماش الجينز لفوق لحد ما الكوتشي يبان.</li><li>- سيبه يقع.</li><li><b>2 · الحيلة (اقعد على الكرسي)</b></li><li>- اشتغل على الرجل اللي ناحية الموبايل.</li><li>- اسحب الطرف لتحت.</li><li>- اتني الزيادة لجوّه.</li><li>- ساوي الطرف حوالين رجلك.</li><li>- شيل إيدك.</li><li><b>3 · الاختبار</b></li><li>- اتني بنطلون الرجل التانية من غير تسجيل.</li><li>- ابدأ قبل العلامة بخطوتين.</li><li>- امشي للعلامة.</li><li>- اقعد على الكرسي اللي وراك.</li><li>- قوم.</li><li><b>كل لقطة</b> مرتين. المونتير بياخد آخر تكرار. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r14">
+<a class="thumb" href="reel14.html" aria-label="افتح ريل 14"><img src="reel14-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">14</span></a>
+<div class="rb"><p class="when">الأربع 20/1<span>14.0 ثانية</span></p>
+<h3>فرح من غير بدلة</h3>
+
+<p class="hook">«معزوم على فرح ومش عايز تلبس بدلة؟»</p>
+<dl><dt>الشكل</dt><dd>لبسة لمناسبة</dd><dt>هتجيب</dt><dd>بدلة، بليزر، بنطلون، قميص، جزمة، كوتشي رياضي</dd></dl>
+<a class="btn" href="reel14.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>معزوم على فرح؟</b> هات حامل موبايل، ولزق ورق.</li><li><b>اللبس:</b> بدلة على شماعة، وبليزر، وبنطلون، وقميص، وجزمة، وكوتشي رياضي.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع صدرك.</li><li>- الموبايل مايتحركش.</li><li>- علّم مكان رجليك باللزق.</li><li>- خلّي رجليك باينة.</li><li>- علّق الشماعة على ضهر كرسي جنبك.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · القطع (بلبس البيت)</b></li><li>- قرّب البليزر من الموبايل.</li><li>- قرّب البنطلون.</li><li>- قرّب القميص.</li><li><b>2 · البداية</b></li><li>- البس القميص والبنطلون والكوتشي.</li><li>- امسك البدلة بالشماعة.</li><li>- هزّها.</li><li>- علّقها جنبك.</li><li><b>3 · رجلك</b></li><li>- خلّيك على العلامة بالكوتشي.</li><li>- هزّ رجلك.</li><li>- اقلعه برّه الصورة.</li><li>- ادخل بالجزمة.</li><li><b>4 · اللبسة كاملة</b></li><li>- البس البليزر.</li><li>- ارجع على العلامة.</li><li>- امسك البدلة وهزّها.</li><li><b>كل لقطة</b> مرتين. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r15">
+<a class="thumb" href="reel15.html" aria-label="افتح ريل 15"><img src="reel15-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">15</span></a>
+<div class="rb"><p class="when">الخميس 21/1<span>14.0 ثانية</span></p>
+<h3>3 غلطات في اللبس الرسمي</h3>
+
+<p class="hook">«لابس رسمي؟ راجع 3 حاجات.»</p>
+<dl><dt>الشكل</dt><dd>كام غلطة وتصحيحها</dd><dt>هتجيب</dt><dd>حزامين، جزمة، كرافتة، جاكيت بزرارين</dd></dl>
+<a class="btn" href="reel15.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>لابس رسمي؟</b> هات حامل موبايل، ولزق ورق، وكرسي.</li><li><b>اللبس:</b> بدلة جاكيتها بزرارين، وقميص، وكرافتة، وحزام بني، وحزام أسود، وجزمة سودا.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع وسطك.</li><li>- علّم مكان رجليك باللزق.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · الحزام (بالبني الأول)</b></li><li>- البس القميص والبنطلون والحزام البني.</li><li>- امسك الجزمة السودا بإيدك.</li><li>- قرّبها جنب قفل الحزام.</li><li>- شدّ الحزام شدّة صغيرة.</li><li>- غيّر الحزام للأسود برّه الصورة.</li><li>- قرّب الجزمة تاني.</li><li><b>2 · الكرافتة</b></li><li>- اربط الكرافتة قصيرة.</li><li>- شاور على آخرها.</li><li>- اربطها تاني برّه الصورة.</li><li>- خلّي آخرها عند قفل الحزام.</li><li>- شاور عليه.</li><li><b>3 · الزرار</b></li><li>- البس الجاكيت.</li><li>- اقفل الزرارين.</li><li>- اقعد.</li><li>- قوم.</li><li>- افتح اللي تحت.</li><li>- اقعد تاني.</li><li><b>كل لقطة</b> مرتين. الموبايل مايتحركش. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r17">
+<a class="thumb" href="reel17.html" aria-label="افتح ريل 17"><img src="reel17-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">17</span></a>
+<div class="rb"><p class="when">السبت 23/1<span>12.4 ثانية</span></p>
+<h3>اختبار 5 ثواني: التيشيرت</h3>
+<p class="try">محتاج تجربة منك قبل التصوير</p>
+<p class="hook">«ارفع إيديك لحد راسك. بطنك بانت؟» <span class="cf">محسن يأكد</span></p>
+<dl><dt>الشكل</dt><dd>قبل وبعد على تفصيلة قريبة</dd><dt>هتجيب</dt><dd>تيشيرتين سادة نفس اللون (قصير وأطول)، بنطلون بحزام</dd></dl>
+<a class="btn" href="reel17.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>ارفع إيديك لحد راسك، بطنك بانت؟</b> موبايل بالطول على حامل عند وسطك، ولزقة تحت رجلك، ونور ثابت.</li><li><b>قبلها:</b> ارفع إيديك <b>لحد راسك بس</b> (مش لآخرها) بالتيشيرت القصير، وبعده بالأطول. جرّب على أكتر من تيشيرت طوله عادي. الفرق باين على الموبايل؟ كمّل. مش باين، أو الأطول كمان بان؟ ماتصوّرش وقول. <span class="cf">محسن يأكد</span></li><li><b>اللبس:</b> تيشيرتين سادة نفس اللون، واحد قصير وواحد طوله مظبوط، ونفس البنطلون بحزام باين.</li><li><b>الكادر:</b> من نص صدرك لنص فخدك. <b>الرفعة في كل اللقطات:</b> إيديك لحد راسك.</li><li><b>1</b> القصير: سجّل، ارفع إيديك لحد راسك، وعِد لحد تلاتة.</li><li><b>2</b> من غير ما توقف التسجيل: نزّل إيد وشاور بيها على الناحية اللي إيدها لسه فوق.</li><li><b>3</b> الأطول، نفس المكان: شاور على طرف التيشيرت من الجنب.</li><li><b>4</b> ارفع إيديك لحد راسك، لف نص لفة، وخليهم فوق لحد ما تعد خمسة.</li><li><b>كل لقطة مرتين</b>، بسرعتك العادية. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r16">
+<a class="thumb" href="reel16.html" aria-label="افتح ريل 16"><img src="reel16-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">16</span></a>
+<div class="rb"><p class="when">الأحد 24/1<span>14.0 ثانية</span></p>
+<h3>أول مرة تقابل أهلها</h3>
+
+<p class="hook">«أول مرة تقابل أهلها؟ بلاش كده.»</p>
+<dl><dt>الشكل</dt><dd>كام غلطة وتصحيحها</dd><dt>هتجيب</dt><dd>لبسة غلط ولبسة صح للزيارة (اختيارك)</dd></dl>
+<a class="btn" href="reel16.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>رايح تقابل أهلها؟</b> هات حامل موبايل، ولزق ورق، وكرسي.</li><li><b>اللبس:</b> تيشيرت بطبعة كبيرة، وبنطلون مقطّع، وكوتشي رياضي، وقميص سادة، وبنطلون سليم، وجزمة.</li><li><b>المكان</b></li><li>- صوّر جنب باب.</li><li>- ثبّت الموبايل على ارتفاع صدرك.</li><li>- علّم مكان رجليك باللزق.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · اللبسة الغلط كلها</b></li><li>- ادخل على العلامة.</li><li>- خبّط على باب أوضتك بجد.</li><li>- شاور على الطبعة.</li><li>- شاور على القطع.</li><li>- ارفع رجلك.</li><li><b>2 · غيّر القميص بس</b></li><li>- ادخل وافرد القميص بإيدك.</li><li><b>3 · غيّر البنطلون</b></li><li>- ادخل واقعد على كرسي.</li><li><b>4 · غيّر الجزمة</b></li><li>- ادخل بخطوتين.</li><li><b>5 · كاملة</b></li><li>- خبّط على الباب.</li><li>- ابتسم.</li><li><b>كل لقطة</b> مرتين. الموبايل مايتحركش. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r7">
+<a class="thumb" href="reel07.html" aria-label="افتح ريل 7"><img src="reel07-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">7</span></a>
+<div class="rb"><p class="when">التلات 26/1<span>14.0 ثانية</span></p>
+<h3>خطوبة صاحبك</h3>
+
+<p class="hook">«خطوبة صاحبك؟ بلاش تبان إنت العريس.»</p>
+<dl><dt>الشكل</dt><dd>لبسة لمناسبة</dd><dt>هتجيب</dt><dd>جاكيت، قميص، بنطلون، جزمة، كرافتة</dd></dl>
+<a class="btn" href="reel07.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>معزوم على خطوبة؟</b> هات حامل موبايل، ولزق ورق.</li><li><b>اللبس:</b> جاكيت، وقميص سادة، وبنطلون لون تاني، وجزمة، وكرافتة.</li><li><b>المكان</b></li><li>- ثبّت الموبايل على ارتفاع صدرك.</li><li>- علّم علامة قريبة، على بُعد دراع.</li><li>- علّم علامة بعيدة (جزمتك باينة).</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · القطع (قبل ما تلبس)</b></li><li>- ارفع الجاكيت قدام الموبايل.</li><li>- ارفع القميص.</li><li>- ارفع البنطلون.</li><li>- ارفع الجزمة.</li><li><b>2 · وإنت لابس كله</b></li><li>- خلّي العقدة واسعة.</li><li>- اقف على العلامة البعيدة.</li><li>- شيل الكرافتة.</li><li>- افتح أول زرار.</li><li><b>3 · القفلة والبداية</b></li><li>- جرّب تغطّي العدسة من العلامة القريبة 3 ثواني.</li><li>- اتفرج: وشك تحت ربع الشاشة اللي فوق.</li><li>- امسك الكرافتة.</li><li>- امشي لحد العلامة القريبة.</li><li>- غطّي النص اللي تحت من العدسة بالكرافتة.</li><li>- خلّي وشك باين فوقها.</li><li><b>وبعدين البداية (سجّل لوحدها)</b></li><li>- اقف على العلامة القريبة.</li><li>- غطّي نفس النص بالكرافتة.</li><li>- هزّها هزّة صغيرة.</li><li>- سيبها مغطية رقبتك.</li><li><b>كل لقطة</b> مرتين. المونتير بياخد آخر تكرار. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r19">
+<a class="thumb" href="reel19.html" aria-label="افتح ريل 19"><img src="reel19-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">19</span></a>
+<div class="rb"><p class="when">الأربع 27/1<span>14.0 ثانية</span></p>
+<h3>الشراب</h3>
+
+<p class="hook">«اقعد كده… شايف إيه فوق الجزمة؟»</p>
+<dl><dt>الشكل</dt><dd>قبل وبعد على تفصيلة قريبة</dd><dt>هتجيب</dt><dd>لبس رسمي، شراب أبيض وشراب غامق</dd></dl>
+<a class="btn" href="reel19.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>الشراب في القعدة.</b> هات حامل موبايل، وكرسي، ولزق ورق.</li><li><b>اللبس:</b> بنطلون رسمي، وجزمة، وشراب رياضي أبيض، وشراب غامق طويل.</li><li><b>المكان</b></li><li>- حط الموبايل على ارتفاع ركبتك.</li><li>- حط الكرسي قدام الموبايل.</li><li>- لفّ الكرسي لحد ما رجليك تبان من الجنب وإنت قاعد.</li><li>- علّم رجلين الكرسي باللزق.</li><li>- علّم رجلين الحامل باللزق.</li><li>- صوّر 3 ثواني واتفرج.</li><li><b>1 · بالأبيض</b></li><li>- اقف قدام الكرسي.</li><li>- اقعد بسرعتك العادية.</li><li>- شاور على الشراب مرتين.</li><li>- وبعدين حط الرجل اللي ناحية الموبايل فوق.</li><li>- قوم.</li><li>- اقعد تاني.</li><li><b>2 · بالغامق</b></li><li>- غيّر الشراب برّه الصورة.</li><li>- اقف قدام الكرسي.</li><li>- اقعد.</li><li>- حط الرجل اللي ناحية الموبايل فوق.</li><li>- هزّ رجلك.</li><li><b>كل لقطة</b> مرتين. الموبايل والكرسي مايتحركوش. الكلام بعدين.</li></ul></details></div>
+</article><article class="reel" id="r20">
+<a class="thumb" href="reel20.html" aria-label="افتح ريل 20"><img src="reel20-cover.jpg" alt="" loading="lazy" width="540" height="960"><span class="no">20</span></a>
+<div class="rb"><p class="when">الخميس 28/1<span>13.8 ثانية</span></p>
+<h3>قميص مكرمش؟ بخار الدش</h3>
+<p class="try">محتاج تجربة منك قبل التصوير</p>
+<p class="hook">«مفيش مكواة؟ علّقه هنا.» <span class="cf">محسن يجرّب ويأكد</span></p>
+<dl><dt>الشكل</dt><dd>حيلة بالإيد من غير قطع</dd><dt>هتجيب</dt><dd>قميص قطن مكرمش، شمّاعة، حمّام فيه مية سخنة</dd></dl>
+<a class="btn" href="reel20.html">شوف الريل</a>
+<details><summary>بطاقة التصوير</summary><ul><li><b>قميص مكرمش؟ علّقه في الحمام.</b> موبايل بالطول على حامل جوه باب الحمام، على أرض ناشفة، ومتعلّم بلزقة. صوّر 4K.</li><li><b>قبلها:</b> شدّه من غير بخار، وبعدين جرّب بالبخار، وصوّر الفرق، واحسب الدقايق. فرق؟ كرمشه تاني وكمّل. مافرقش؟ ماتصوّرش وقول.</li><li><b>اللبس:</b> قميص قطن فاتح ومكرمش بجد، على شمّاعة جنب الدش ومش تحت المية.</li><li><b>1</b> القميص كله والدش باينين، وصباعك نازل على الكرمشة، وبعدها شدّه من تحت مرة.</li><li><b>2</b> سجّل، وإيدك على الحنفية افتح السخنة، وقّف التسجيل، طلّع الموبايل والحامل برّه، واقفل الباب.</li><li><b>3</b> اقفل المية، رجّع الحامل على اللزقة، امسح العدسة، وسجّل. ماتحرّكش الموبايل.</li><li><b>4</b> نفس كادر 1: امسك الشمّاعة وشد القميص من تحت مرة.</li><li><b>5</b> البسه برّه الحمام، الموبايل قدامك من الدقن للوسط، وحرّك دراعك.</li><li><b>من غير مكواة</b>، ومتلمسش القميص غير شدة 1 و4.</li><li><b>كل لقطة مرتين</b> ماعدا 2 و4، مرة واحدة. الكلام بعدين.</li></ul></details></div>
+</article></div></section>
+</main><footer>اتعمل في RE ArtStudio</footer>
+<script>
+document.querySelectorAll('input[data-k]').forEach(function(c){var k='mk-'+c.dataset.k;try{c.checked=localStorage.getItem(k)==='1'}catch(e){}c.addEventListener('change',function(){try{localStorage.setItem(k,c.checked?'1':'0')}catch(e){}})});
+var L=[].slice.call(document.querySelectorAll('#nav a'));
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)L.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s)})}
+</script></body></html>
